@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz identification véhicules</title>
+<meta name="claude:search" content="Application de quiz pour apprendre à identifier les véhicules militaires. On choisit une catégorie (infanterie, cavalerie, génie, artillerie, logistique, aéronef, drone), puis une origine (France, OTAN, Chine, Russie), puis un quiz facile, moyen ou difficile, et on répond à des questions à choix multiples. Interface mobile kaki et sable, pensée pour être ouverte depuis un QR code.">
+<meta name="theme-color" content="#2f3a24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ece6d2,#161a12);--card:light-dark(#fbf8ee,#232a1c);--ink:light-dark(#1d2216,#ece6d2);--mute:light-dark(#5d6350,#a6ab96);--olive:#2f3a24;--olive2:light-dark(#4b5a37,#6f8152);--acc:#e0702a;--ok:light-dark(#2f7d32,#6cc070);--ko:light-dark(#b3261e,#ef7a70);--line:light-dark(#d6ceb4,#36402b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Saira,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--olive);color:#ece6d2;padding:20px 16px 18px}
+header .in,main{max-width:760px;margin:0 auto}
+h1{font:400 clamp(30px,8vw,46px)/1.05 "Saira Stencil One",Saira,sans-serif;margin:0}
+header p{margin:6px 0 0;color:#c9c3ab}
+main{padding:16px 16px 40px}
+h2{font-size:22px;line-height:1.2;margin:8px 0 14px}
+h3{font-size:15px;margin:22px 0 8px;color:var(--mute);font-weight:600}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px;color:var(--mute);font-size:14px}
+.crumb button{background:none;border:0;padding:6px 0;text-decoration:underline;min-height:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 14px;text-align:left;min-height:88px;display:flex;flex-direction:column;justify-content:space-between;gap:6px}
+.tile b{font-size:18px;line-height:1.2}
+.tile small{color:var(--mute);font-size:14px}
+.tile:hover{border-color:var(--olive2)}
+.tile:disabled{opacity:.45;cursor:default}
+.list{display:grid;gap:8px}
+.row{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;min-height:56px}
+.row span{color:var(--mute);font-size:14px;white-space:nowrap}
+.lvl{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;color:#fff}
+.facile{background:#4f7a35}.moyen{background:#c98a1b}.difficile{background:#a8322a}
+.empty{color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:14px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:4px 0 16px}
+.bar i{display:block;height:100%;background:var(--acc);transition:width .3s}
+.q{font-size:19px;font-weight:600;line-height:1.35;margin:0 0 14px}
+.pic{width:100%;max-height:300px;object-fit:contain;background:#000;border-radius:10px;margin-bottom:14px}
+.ch{display:grid;gap:8px}
+.ch button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:13px 14px;text-align:left;min-height:52px;font-weight:600}
+.ch button.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}
+.ch button.bad{border-color:var(--ko);background:color-mix(in srgb,var(--ko) 15%,var(--card))}
+.info{margin-top:14px;padding:12px 14px;border-left:4px solid var(--olive2);background:var(--card);border-radius:0 10px 10px 0}
+.main{display:block;width:100%;margin-top:16px;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:14px;font-weight:700;font-size:17px;min-height:52px}
+.sec{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.score{font:400 64px/1 "Saira Stencil One",sans-serif;margin:16px 0 4px;color:var(--olive2)}
+footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--mute);font-size:13px}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>Identif' véhicules</h1><p>Quiz d'identification des véhicules militaires</p></div></header>
+<main id="app"><p>Chargement des quiz…</p></main>
+<footer id="foot"></footer>
+<script>
+{
+const CATS=[["infanterie","Infanterie"],["cavalerie","Cavalerie"],["genie","Génie"],["artillerie","Artillerie"],["logistique","Logistique"],["aeronef","Aéronef"],["drone","Drone"]];
+const ORIG=[["france","France"],["otan","OTAN"],["chine","Chine"],["russie","Russie"]];
+const LVL=[["facile","Facile"],["moyen","Moyen"],["difficile","Difficile"]];
+const lab=(arr,k)=>(arr.find(a=>a[0]===k)||[k,k])[1];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const app=document.getElementById("app");
+let DATA=[],st={v:"cats"};
+const best=id=>{try{return JSON.parse(localStorage.getItem("best-"+id))}catch(e){return null}};
+const saveBest=(id,s,n)=>{try{const b=best(id);if(!b||s>b.s)localStorage.setItem("best-"+id,JSON.stringify({s,n}))}catch(e){}};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+function go(s){st=s;render();scrollTo(0,0)}
+function crumb(){
+  const p=[`<button data-go="cats">Catégories</button>`];
+  if(st.cat)p.push(st.v==="origs"?`<b>${esc(lab(CATS,st.cat))}</b>`:`<button data-go="origs">${esc(lab(CATS,st.cat))}</button>`);
+  if(st.orig&&st.v!=="origs")p.push(`<b>${esc(lab(ORIG,st.orig))}</b>`);
+  return `<nav class="crumb">${p.join(" › ")}</nav>`;
+}
+function render(){
+  const v=st.v;
+  if(v==="cats"){
+    app.innerHTML=`<h2>Choisis une catégorie</h2><div class="grid">${CATS.map(([k,l])=>{const n=DATA.filter(q=>q.categorie===k).length;return `<button class="tile" data-cat="${k}"><b>${l}</b><small>${n?n+" quiz":"Bientôt disponible"}</small></button>`}).join("")}</div>`;
+  }else if(v==="origs"){
+    app.innerHTML=crumb()+`<h2>${esc(lab(CATS,st.cat))} : choisis une origine</h2><div class="grid">${ORIG.map(([k,l])=>{const n=DATA.filter(q=>q.categorie===st.cat&&q.origine===k).length;return `<button class="tile" data-orig="${k}" ${n?"":"disabled"}><b>${l}</b><small>${n?n+" quiz":"Bientôt disponible"}</small></button>`}).join("")}</div>`;
+  }else if(v==="list"){
+    const qs=DATA.filter(q=>q.categorie===st.cat&&q.origine===st.orig);
+    app.innerHTML=crumb()+`<h2>${esc(lab(CATS,st.cat))} · ${esc(lab(ORIG,st.orig))}</h2>`+LVL.map(([k,l])=>{const g=qs.filter(q=>q.niveau===k);return `<h3><span class="lvl ${k}">${l}</span></h3>`+(g.length?`<div class="list">${g.map(q=>{const b=best(q.id);return `<button class="row" data-quiz="${esc(q.id)}"><b>${esc(q.titre)}</b><span>${q.questions.length} questions${b?" · record "+b.s+"/"+b.n:""}</span></button>`}).join("")}</div>`:`<div class="empty">Pas encore de quiz à ce niveau.</div>`)}).join("");
+  }else if(v==="play"){
+    const z=st.quiz,i=st.i,q=st.qs[i],n=st.qs.length;
+    app.innerHTML=crumb()+`<h2>${esc(z.titre)} <span class="lvl ${esc(z.niveau)}">${esc(lab(LVL,z.niveau))}</span></h2>
+    <div class="crumb">Question ${i+1} sur ${n} · Score ${st.score}</div><div class="bar"><i style="width:${i/n*100}%"></i></div>
+    ${q.image?`<img class="pic" src="images/${esc(q.image)}" alt="Véhicule à identifier">`:""}
+    <p class="q">${esc(q.q)}</p>
+    <div class="ch">${q.ord.map((c,j)=>{let cl="";if(st.ans!=null){if(c===q.reponse)cl="good";else if(j===st.ans)cl="bad"}return `<button class="${cl}" data-ans="${j}" ${st.ans!=null?"disabled":""}>${esc(c)}</button>`}).join("")}</div>
+    ${st.ans!=null?`<div class="info"><b>${q.ord[st.ans]===q.reponse?"Bonne réponse !":"Raté : c'est "+esc(q.reponse)+"."}</b>${q.info?"<br>"+esc(q.info):""}</div><button class="main" data-next>${i+1<n?"Question suivante":"Voir mon score"}</button>`:""}`;
+  }else if(v==="end"){
+    const z=st.quiz,n=st.qs.length,s=st.score,pct=s/n;
+    app.innerHTML=crumb()+`<h2>${esc(z.titre)}</h2><div class="score">${s}/${n}</div>
+    <p>${pct===1?"Parfait, identification sans faute.":pct>=.6?"Bon travail, encore un effort pour le sans-faute.":"À revoir : relance le quiz pour progresser."}</p>
+    <button class="main" data-quiz="${esc(z.id)}">Recommencer</button><button class="main sec" data-go="list">Autres quiz</button>`;
+  }
+}
+function start(id){
+  const z=DATA.find(q=>q.id===id);if(!z)return;
+  go({v:"play",cat:z.categorie,orig:z.origine,quiz:z,qs:shuffle(z.questions).map(q=>({...q,ord:shuffle(q.choix)})),i:0,score:0,ans:null});
+}
+app.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b||b.disabled)return;const d=b.dataset;
+  if(d.cat)go({v:"origs",cat:d.cat});
+  else if(d.orig)go({v:"list",cat:st.cat,orig:d.orig});
+  else if(d.quiz)start(d.quiz);
+  else if(d.go)go({v:d.go,cat:d.go==="cats"?null:st.cat,orig:d.go==="list"?st.orig:null});
+  else if(d.ans!=null&&st.ans==null){st.ans=+d.ans;if(st.qs[st.i].ord[st.ans]===st.qs[st.i].reponse)st.score++;render()}
+  else if("next" in d){if(st.i+1<st.qs.length){st.i++;st.ans=null;go(st)}else{saveBest(st.quiz.id,st.score,st.qs.length);go({...st,v:"end"})}}
+});
+fetch("quizzes.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  DATA=(j.quiz||[]).filter(q=>q&&q.id&&Array.isArray(q.questions)&&q.questions.length);
+  document.getElementById("foot").textContent=`Version des quiz ${j.version||"?"} · mise à jour le ${j.miseAJour||"?"} · ${DATA.length} quiz`;
+  render();
+}).catch(()=>{app.innerHTML=`<p>Impossible de charger les quiz. Vérifie ta connexion puis recharge la page.</p>`});
+}
+</script>
+</body>
+</html>

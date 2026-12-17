@@ -1,0 +1,234 @@
+{
+  "version": "1.0",
+  "miseAJour": "2026-12-17",
+  "quiz": [
+    {
+      "id": "inf-fr-facile",
+      "titre": "Les blindés de l'infanterie française",
+      "categorie": "infanterie", "origine": "france", "niveau": "facile",
+      "questions": [
+        {"q": "Blindé 8x8 armé d'un canon de 25 mm, il transporte un groupe de combat de 9 fantassins. Il équipe l'infanterie depuis 2008.", "image": "", "choix": ["VBCI", "VAB", "Griffon", "AMX-10P"], "reponse": "VBCI", "info": "Véhicule Blindé de Combat d'Infanterie, conçu par Nexter et Renault Trucks Defense."},
+        {"q": "Blindé 6x6 du programme Scorpion, il remplace le VAB dans les régiments.", "image": "", "choix": ["Griffon", "Jaguar", "Serval", "VBCI"], "reponse": "Griffon", "info": "Le Griffon est le Véhicule Blindé Multi-Rôles (VBMR) lourd du programme Scorpion."},
+        {"q": "Véhicule 4x4 à la silhouette anguleuse, en service depuis la fin des années 1970 et progressivement remplacé par le Griffon.", "image": "", "choix": ["VAB", "VBL", "AMX-10P", "Serval"], "reponse": "VAB", "info": "Le Véhicule de l'Avant Blindé a été le transport de troupes emblématique de l'armée de Terre pendant 40 ans."},
+        {"q": "Petit blindé 4x4 du programme Scorpion, version légère du VBMR.", "image": "", "choix": ["Serval", "Griffon", "VBL", "Jaguar"], "reponse": "Serval", "info": "Le Serval est le VBMR léger, plus compact et plus mobile que le Griffon."},
+        {"q": "Véhicule de combat d'infanterie chenillé, prédécesseur du VBCI, armé d'un canon de 20 mm.", "image": "", "choix": ["AMX-10P", "AMX-30", "VAB", "AMX-10RC"], "reponse": "AMX-10P", "info": "L'AMX-10P a servi de VCI chenillé à l'armée de Terre jusqu'à l'arrivée du VBCI."}
+      ]
+    },
+    {
+      "id": "cav-fr-facile",
+      "titre": "Les blindés de la cavalerie française",
+      "categorie": "cavalerie", "origine": "france", "niveau": "facile",
+      "questions": [
+        {"q": "Char de combat principal français, canon de 120 mm, chargeur automatique, équipage de 3.", "image": "", "choix": ["Leclerc", "AMX-30", "AMX-10RC", "Jaguar"], "reponse": "Leclerc", "info": "Grâce à son chargeur automatique, le Leclerc n'a pas besoin de chargeur humain."},
+        {"q": "Engin blindé à roues 6x6 armé d'un canon de 105 mm, souvent appelé « char à roues ».", "image": "", "choix": ["AMX-10RC", "VBCI", "Griffon", "ERC-90 Sagaie"], "reponse": "AMX-10RC", "info": "L'AMX-10RC est progressivement remplacé par le Jaguar."},
+        {"q": "Blindé de reconnaissance 6x6 du programme Scorpion, canon de 40 mm à munitions télescopées et missiles MMP.", "image": "", "choix": ["Jaguar", "Griffon", "Serval", "AMX-10RC"], "reponse": "Jaguar", "info": "Le Jaguar est l'EBRC : Engin Blindé de Reconnaissance et de Combat."},
+        {"q": "Petit véhicule blindé 4x4 de Panhard, très utilisé pour la reconnaissance et la liaison.", "image": "", "choix": ["VBL", "VAB", "Serval", "VBCI"], "reponse": "VBL", "info": "VBL : Véhicule Blindé Léger."},
+        {"q": "Char français des années 1960, prédécesseur du Leclerc, armé d'un canon de 105 mm.", "image": "", "choix": ["AMX-30", "AMX-13", "Leclerc", "AMX-10RC"], "reponse": "AMX-30", "info": "L'AMX-30 a été remplacé par le Leclerc à partir des années 1990."}
+      ]
+    },
+    {
+      "id": "cav-fr-difficile",
+      "titre": "Cavalerie française : les détails",
+      "categorie": "cavalerie", "origine": "france", "niveau": "difficile",
+      "questions": [
+        {"q": "Blindé 6x6 Panhard armé d'un canon de 90 mm, il a longtemps équipé la cavalerie légère.", "image": "", "choix": ["ERC-90 Sagaie", "AMX-10RC", "VBL", "Jaguar"], "reponse": "ERC-90 Sagaie", "info": "L'ERC-90 Sagaie a été remplacé par le Jaguar."},
+        {"q": "Parmi ces chars, lequel possède un chargeur automatique qui réduit l'équipage à 3 ?", "image": "", "choix": ["Leclerc", "Leopard 2", "M1 Abrams", "Challenger 2"], "reponse": "Leclerc", "info": "Les trois autres chars utilisent un chargeur humain et ont 4 membres d'équipage."},
+        {"q": "Le moteur du Leclerc utilise un système de suralimentation particulier. Lequel ?", "image": "", "choix": ["Hyperbar", "Turbine à gaz", "Biturbo séquentiel", "Compresseur volumétrique"], "reponse": "Hyperbar", "info": "Le moteur V8X de la SACM utilise le système Hyperbar, qui associe turbocompresseur et chambre de combustion."},
+        {"q": "Quel véhicule remplace à la fois l'AMX-10RC et l'ERC-90 Sagaie ?", "image": "", "choix": ["Jaguar", "Griffon", "Serval", "Leclerc XLR"], "reponse": "Jaguar", "info": "Le Jaguar (EBRC) reprend les missions de reconnaissance et de combat des deux engins."},
+        {"q": "Quelle société développe le canon de 40 mm à munitions télescopées du Jaguar ?", "image": "", "choix": ["CTA International", "Rheinmetall", "MBDA", "Thales"], "reponse": "CTA International", "info": "CTA International est une coentreprise de Nexter (KNDS France) et BAE Systems."}
+      ]
+    },
+    {
+      "id": "art-fr-moyen",
+      "titre": "L'artillerie française",
+      "categorie": "artillerie", "origine": "france", "niveau": "moyen",
+      "questions": [
+        {"q": "Canon de 155 mm monté sur camion, capable de tirer plusieurs obus puis de quitter sa position en quelques minutes.", "image": "", "choix": ["CAESAR", "AUF1", "LRU", "MO 120 RT"], "reponse": "CAESAR", "info": "CAmion Équipé d'un Système d'ARtillerie, fabriqué par KNDS France (ex-Nexter)."},
+        {"q": "Lance-roquettes multiple chenillé de l'armée de Terre, tirant des roquettes guidées à environ 70 km.", "image": "", "choix": ["LRU", "CAESAR", "Mistral", "AUF1"], "reponse": "LRU", "info": "Le Lance-Roquettes Unitaire est basé sur le M270 américain."},
+        {"q": "Missile sol-air très courte portée, portable, souvent tiré depuis un poste de tir sur trépied.", "image": "", "choix": ["Mistral", "MMP", "Crotale", "Aster"], "reponse": "Mistral", "info": "Le Mistral est fabriqué par MBDA et utilisé par l'artillerie sol-air."},
+        {"q": "Mortier lourd de 120 mm rayé et tracté, en service dans l'armée de Terre.", "image": "", "choix": ["MO 120 RT", "CAESAR", "AUF1", "LRU"], "reponse": "MO 120 RT", "info": "Le mortier de 120 mm rayé tracté peut tirer à plus de 8 km."},
+        {"q": "Automoteur chenillé de 155 mm sur châssis AMX-30, aujourd'hui retiré du service.", "image": "", "choix": ["AUF1", "CAESAR", "PzH 2000", "M109"], "reponse": "AUF1", "info": "L'AUF1 (ou GCT) a été remplacé par le CAESAR."}
+      ]
+    },
+    {
+      "id": "gen-fr-moyen",
+      "titre": "Les engins du génie français",
+      "categorie": "genie", "origine": "france", "niveau": "moyen",
+      "questions": [
+        {"q": "Blindé du génie sur châssis AMX-30, équipé d'une lame et d'un bras, il ouvre des passages et dégage les obstacles.", "image": "", "choix": ["EBG", "SPRAT", "PFM", "EFA"], "reponse": "EBG", "info": "EBG : Engin Blindé du Génie."},
+        {"q": "Camion poseur de pont capable de déployer rapidement une travée pour franchir une brèche.", "image": "", "choix": ["SPRAT", "EBG", "Buffalo", "PFM"], "reponse": "SPRAT", "info": "SPRAT : Système de Pose Rapide de Travées."},
+        {"q": "Grand véhicule 6x6 à fond en V, avec un bras articulé pour inspecter les engins explosifs, utilisé pour l'ouverture d'itinéraire en Afghanistan.", "image": "", "choix": ["Buffalo", "VAB", "EBG", "Griffon"], "reponse": "Buffalo", "info": "Le Buffalo est un véhicule américain résistant aux mines (MRAP)."},
+        {"q": "Pont flottant composé de modules motorisés qu'on assemble sur l'eau.", "image": "", "choix": ["PFM", "SPRAT", "EFA", "EBG"], "reponse": "PFM", "info": "PFM : Pont Flottant Motorisé."},
+        {"q": "Engin amphibie qui roule jusqu'à la rivière puis sert de bac ou de pont flottant.", "image": "", "choix": ["EFA", "PFM", "SPRAT", "Buffalo"], "reponse": "EFA", "info": "EFA : Engin de Franchissement de l'Avant."}
+      ]
+    },
+    {
+      "id": "aer-fr-facile",
+      "titre": "Les aéronefs français",
+      "categorie": "aeronef", "origine": "france", "niveau": "facile",
+      "questions": [
+        {"q": "Avion de combat bimoteur omnirôle de Dassault, aile delta avec plans canards.", "image": "", "choix": ["Rafale", "Mirage 2000", "Eurofighter", "Mirage F1"], "reponse": "Rafale", "info": "Le Rafale équipe l'armée de l'Air et de l'Espace et la Marine nationale."},
+        {"q": "Hélicoptère d'attaque franco-allemand, équipage de 2 en tandem.", "image": "", "choix": ["Tigre", "Caïman", "Gazelle", "Puma"], "reponse": "Tigre", "info": "Le Tigre est fabriqué par Airbus Helicopters."},
+        {"q": "Hélicoptère de manœuvre de l'ALAT, version française du NH90.", "image": "", "choix": ["Caïman", "Cougar", "Tigre", "Puma"], "reponse": "Caïman", "info": "Le Caïman transporte une vingtaine de soldats équipés."},
+        {"q": "Avion de transport militaire européen à quatre turbopropulseurs.", "image": "", "choix": ["A400M Atlas", "C-130 Hercules", "C-160 Transall", "CASA CN-235"], "reponse": "A400M Atlas", "info": "L'A400M remplace le Transall en France."},
+        {"q": "Avion de combat monomoteur de Dassault à aile delta, sans plans canards.", "image": "", "choix": ["Mirage 2000", "Rafale", "Super Étendard", "Alphajet"], "reponse": "Mirage 2000", "info": "Le Mirage 2000 est entré en service au début des années 1980."}
+      ]
+    },
+    {
+      "id": "dro-fr-moyen",
+      "titre": "Les drones en service en France",
+      "categorie": "drone", "origine": "france", "niveau": "moyen",
+      "questions": [
+        {"q": "Drone tactique de Safran en service dans l'armée de Terre, successeur du SDTI.", "image": "", "choix": ["Patroller", "Reaper", "Eurodrone", "Black Hornet"], "reponse": "Patroller", "info": "Le Patroller est un drone de reconnaissance à moyenne altitude."},
+        {"q": "Drone MALE américain armé, utilisé par l'armée de l'Air et de l'Espace au Sahel.", "image": "", "choix": ["MQ-9 Reaper", "RQ-4 Global Hawk", "Patroller", "Harfang"], "reponse": "MQ-9 Reaper", "info": "MALE : Moyenne Altitude Longue Endurance."},
+        {"q": "Micro-drone de quelques dizaines de grammes, en forme de mini hélicoptère, utilisé par les fantassins.", "image": "", "choix": ["Black Hornet", "Patroller", "SDTI", "Reaper"], "reponse": "Black Hornet", "info": "Le Black Hornet tient dans la main et sert à voir derrière un mur ou un bâtiment."},
+        {"q": "Drone MALE européen développé par l'Allemagne, la France, l'Italie et l'Espagne.", "image": "", "choix": ["Eurodrone", "Patroller", "Harfang", "Reaper"], "reponse": "Eurodrone", "info": "L'Eurodrone doit réduire la dépendance européenne aux drones américains."},
+        {"q": "Ancien drone tactique de l'armée de Terre, lancé par catapulte, remplacé par le Patroller.", "image": "", "choix": ["SDTI", "Harfang", "Black Hornet", "Eurodrone"], "reponse": "SDTI", "info": "Le SDTI (Système de Drone Tactique Intérimaire) était basé sur le Sperwer de Sagem."}
+      ]
+    },
+    {
+      "id": "cav-ru-moyen",
+      "titre": "Les chars russes",
+      "categorie": "cavalerie", "origine": "russie", "niveau": "moyen",
+      "questions": [
+        {"q": "Char soviétique très produit, canon de 125 mm, chargeur automatique, équipage de 3, tourelle basse en dôme.", "image": "", "choix": ["T-72", "T-55", "T-14", "Leopard 2"], "reponse": "T-72", "info": "Le T-72 a été produit à des dizaines de milliers d'exemplaires et largement exporté."},
+        {"q": "Char russe dérivé du T-72, équipé à l'origine du système Shtora avec deux projecteurs de chaque côté du canon.", "image": "", "choix": ["T-90", "T-80", "T-64", "T-14"], "reponse": "T-90", "info": "Le Shtora brouille les missiles antichars guidés."},
+        {"q": "Char soviétique propulsé par une turbine à gaz.", "image": "", "choix": ["T-80", "T-72", "T-90", "T-62"], "reponse": "T-80", "info": "Comme l'Abrams américain, le T-80 utilise une turbine à gaz."},
+        {"q": "Char de nouvelle génération sur plate-forme Armata, avec tourelle inhabitée.", "image": "", "choix": ["T-14", "T-90M", "T-80BVM", "BMP-3"], "reponse": "T-14", "info": "Dans le T-14, l'équipage est placé dans une capsule blindée à l'avant de la caisse."},
+        {"q": "Char soviétique des années 1950, canon de 100 mm, très exporté.", "image": "", "choix": ["T-55", "T-72", "T-80", "PT-76"], "reponse": "T-55", "info": "La famille T-54/T-55 est l'une des plus produites de l'histoire."}
+      ]
+    },
+    {
+      "id": "inf-ru-facile",
+      "titre": "L'infanterie russe",
+      "categorie": "infanterie", "origine": "russie", "niveau": "facile",
+      "questions": [
+        {"q": "Véhicule de combat d'infanterie chenillé armé d'un canon de 30 mm.", "image": "", "choix": ["BMP-2", "BTR-82A", "T-72", "Tigr"], "reponse": "BMP-2", "info": "Le BMP-2 porte aussi un lance-missiles antichar sur sa tourelle."},
+        {"q": "Transport de troupes 8x8 armé d'un canon de 30 mm.", "image": "", "choix": ["BTR-82A", "BMP-2", "BRDM-2", "MT-LB"], "reponse": "BTR-82A", "info": "Le BTR-82A est une modernisation du BTR-80."},
+        {"q": "VCI chenillé armé à la fois d'un canon de 100 mm et d'un canon de 30 mm.", "image": "", "choix": ["BMP-3", "BMP-2", "BMP-1", "BTR-80"], "reponse": "BMP-3", "info": "Le canon de 100 mm du BMP-3 peut aussi tirer des missiles."},
+        {"q": "Véhicule de combat chenillé léger, conçu pour être parachuté avec les troupes aéroportées (VDV).", "image": "", "choix": ["BMD-4M", "BMP-3", "MT-LB", "BTR-82A"], "reponse": "BMD-4M", "info": "BMD : Boyevaya Mashina Desanta, véhicule de combat aéroporté."},
+        {"q": "Véhicule blindé 4x4 de la firme GAZ, utilisé par l'armée et la police russes.", "image": "", "choix": ["Tigr", "BRDM-2", "BTR-80", "MT-LB"], "reponse": "Tigr", "info": "Le GAZ Tigr est souvent comparé au Humvee américain."}
+      ]
+    },
+    {
+      "id": "art-ru-difficile",
+      "titre": "L'artillerie russe",
+      "categorie": "artillerie", "origine": "russie", "niveau": "difficile",
+      "questions": [
+        {"q": "Automoteur chenillé de 152 mm, principal obusier automoteur russe.", "image": "", "choix": ["2S19 Msta-S", "2S7 Pion", "2S1 Gvozdika", "TOS-1A"], "reponse": "2S19 Msta-S", "info": "Le 2S19 est construit sur une caisse dérivée du T-72/T-80."},
+        {"q": "Lance-roquettes multiple de 122 mm à 40 tubes sur camion Ural.", "image": "", "choix": ["BM-21 Grad", "BM-27 Uragan", "BM-30 Smerch", "TOS-1A"], "reponse": "BM-21 Grad", "info": "Le Grad est l'un des lance-roquettes les plus répandus au monde."},
+        {"q": "Lance-roquettes thermobariques sur châssis de char T-72.", "image": "", "choix": ["TOS-1A", "BM-21 Grad", "2S19 Msta-S", "Pantsir-S1"], "reponse": "TOS-1A", "info": "Le TOS-1A a une portée courte et doit s'approcher du front."},
+        {"q": "Système de missiles balistiques à courte portée, sur camion 8x8 portant deux missiles.", "image": "", "choix": ["Iskander-M", "S-400", "Tochka-U", "BM-30 Smerch"], "reponse": "Iskander-M", "info": "L'Iskander-M (9K720) tire des missiles balistiques et peut aussi tirer des missiles de croisière."},
+        {"q": "Automoteur de très gros calibre, 203 mm, avec un canon non protégé par une tourelle.", "image": "", "choix": ["2S7 Pion", "2S19 Msta-S", "2S3 Akatsiya", "2S1 Gvozdika"], "reponse": "2S7 Pion", "info": "Le 2S7 Pion est l'un des automoteurs les plus puissants en service."}
+      ]
+    },
+    {
+      "id": "aer-ru-moyen",
+      "titre": "Les aéronefs russes",
+      "categorie": "aeronef", "origine": "russie", "niveau": "moyen",
+      "questions": [
+        {"q": "Hélicoptère d'attaque à deux rotors coaxiaux contrarotatifs, équipage assis côte à côte.", "image": "", "choix": ["Ka-52", "Mi-28", "Mi-24", "Mi-8"], "reponse": "Ka-52", "info": "Le Ka-52 « Alligator » n'a pas de rotor de queue."},
+        {"q": "Hélicoptère d'assaut pouvant aussi transporter 8 soldats, surnommé « Hind » par l'OTAN.", "image": "", "choix": ["Mi-24", "Ka-52", "Mi-8", "Mi-28"], "reponse": "Mi-24", "info": "Le Mi-24 combine hélicoptère d'attaque et transport de troupes."},
+        {"q": "Chasseur-bombardier dont les deux pilotes sont assis côte à côte, surnommé « Fullback ».", "image": "", "choix": ["Su-34", "Su-35", "Su-57", "MiG-31"], "reponse": "Su-34", "info": "Son nez aplati lui vaut aussi le surnom de « caneton »."},
+        {"q": "Chasseur furtif russe de 5e génération.", "image": "", "choix": ["Su-57", "Su-35", "MiG-29", "Su-27"], "reponse": "Su-57", "info": "Le Su-57 est le premier avion furtif russe en service."},
+        {"q": "Hélicoptère de transport bimoteur, un des plus produits au monde.", "image": "", "choix": ["Mi-8", "Mi-26", "Ka-27", "Mi-24"], "reponse": "Mi-8", "info": "La famille Mi-8/Mi-17 est utilisée par des dizaines de pays."}
+      ]
+    },
+    {
+      "id": "dro-ru-moyen",
+      "titre": "Les drones russes",
+      "categorie": "drone", "origine": "russie", "niveau": "moyen",
+      "questions": [
+        {"q": "Drone de reconnaissance à aile fixe et moteur thermique, lancé par catapulte, très utilisé pour régler l'artillerie.", "image": "", "choix": ["Orlan-10", "Lancet", "Geran-2", "Forpost"], "reponse": "Orlan-10", "info": "L'Orlan-10 est l'un des drones tactiques russes les plus répandus."},
+        {"q": "Munition rôdeuse du constructeur ZALA, avec deux jeux d'ailes en X.", "image": "", "choix": ["Lancet", "Orlan-10", "Geran-2", "Orion"], "reponse": "Lancet", "info": "Le Lancet plonge sur sa cible après l'avoir repérée."},
+        {"q": "Désignation russe du drone kamikaze iranien Shahed-136, à aile delta.", "image": "", "choix": ["Geran-2", "Lancet", "Orlan-10", "Forpost"], "reponse": "Geran-2", "info": "Le Geran-2 est utilisé pour des frappes à longue distance."},
+        {"q": "Drone MALE russe fabriqué sous licence à partir du Searcher israélien.", "image": "", "choix": ["Forpost", "Orion", "Orlan-10", "Geran-2"], "reponse": "Forpost", "info": "Le Forpost a été produit par l'usine UZGA à Ekaterinbourg."},
+        {"q": "Drone MALE russe armé, aussi appelé Inokhodets.", "image": "", "choix": ["Orion", "Forpost", "Okhotnik", "Lancet"], "reponse": "Orion", "info": "L'Orion peut porter des bombes et missiles guidés légers."}
+      ]
+    },
+    {
+      "id": "cav-otan-facile",
+      "titre": "Les chars de l'OTAN",
+      "categorie": "cavalerie", "origine": "otan", "niveau": "facile",
+      "questions": [
+        {"q": "Char allemand de 120 mm, le plus répandu dans les armées européennes.", "image": "", "choix": ["Leopard 2", "Leclerc", "Challenger 2", "Ariete"], "reponse": "Leopard 2", "info": "Le Leopard 2 est fabriqué par KNDS Deutschland (ex-Krauss-Maffei Wegmann)."},
+        {"q": "Char américain propulsé par une turbine à gaz.", "image": "", "choix": ["M1 Abrams", "M60 Patton", "Leopard 2", "T-80"], "reponse": "M1 Abrams", "info": "La turbine AGT1500 de l'Abrams développe 1 500 ch."},
+        {"q": "Char britannique armé d'un canon rayé de 120 mm.", "image": "", "choix": ["Challenger 2", "Leopard 2", "M1 Abrams", "Chieftain"], "reponse": "Challenger 2", "info": "Le Challenger 2 est modernisé en Challenger 3, avec un canon lisse."},
+        {"q": "Char de combat principal italien.", "image": "", "choix": ["Ariete", "Centauro", "Leopard 1", "Dardo"], "reponse": "Ariete", "info": "L'Ariete est produit par le consortium Iveco-Oto Melara."},
+        {"q": "Char allemand des années 1960, prédécesseur du Leopard 2, armé d'un canon de 105 mm.", "image": "", "choix": ["Leopard 1", "M48 Patton", "AMX-30", "Leopard 2"], "reponse": "Leopard 1", "info": "Le Leopard 1 a équipé de nombreuses armées de l'OTAN."}
+      ]
+    },
+    {
+      "id": "art-otan-moyen",
+      "titre": "L'artillerie de l'OTAN",
+      "categorie": "artillerie", "origine": "otan", "niveau": "moyen",
+      "questions": [
+        {"q": "Lance-roquettes américain sur camion 6x6, portant un seul module de 6 roquettes guidées.", "image": "", "choix": ["M142 HIMARS", "M270 MLRS", "M109", "Archer"], "reponse": "M142 HIMARS", "info": "HIMARS : High Mobility Artillery Rocket System."},
+        {"q": "Lance-roquettes américain chenillé, portant deux modules de 6 roquettes.", "image": "", "choix": ["M270 MLRS", "M142 HIMARS", "PzH 2000", "M109"], "reponse": "M270 MLRS", "info": "Le LRU français est une version du M270."},
+        {"q": "Automoteur chenillé allemand de 155 mm, avec un long tube de 52 calibres.", "image": "", "choix": ["PzH 2000", "M109", "AS-90", "CAESAR"], "reponse": "PzH 2000", "info": "Le PzH 2000 peut tirer plusieurs obus qui arrivent en même temps sur la cible."},
+        {"q": "Automoteur chenillé américain de 155 mm, le plus répandu dans l'OTAN.", "image": "", "choix": ["M109", "PzH 2000", "M270 MLRS", "AS-90"], "reponse": "M109", "info": "Le M109 est en service depuis les années 1960 et a été modernisé plusieurs fois (version Paladin)."},
+        {"q": "Canon suédois de 155 mm, monté sur un camion articulé Volvo, servi depuis la cabine.", "image": "", "choix": ["Archer", "CAESAR", "Zuzana", "Dana"], "reponse": "Archer", "info": "Le système Archer est entièrement automatisé : l'équipage ne sort pas de la cabine."}
+      ]
+    },
+    {
+      "id": "dro-otan-facile",
+      "titre": "Les drones de l'OTAN",
+      "categorie": "drone", "origine": "otan", "niveau": "facile",
+      "questions": [
+        {"q": "Drone armé turc, devenu célèbre en Ukraine en 2022.", "image": "", "choix": ["Bayraktar TB2", "MQ-9 Reaper", "Heron", "Wing Loong"], "reponse": "Bayraktar TB2", "info": "Le TB2 est fabriqué par l'entreprise turque Baykar."},
+        {"q": "Drone américain de surveillance à très haute altitude et très longue endurance.", "image": "", "choix": ["RQ-4 Global Hawk", "RQ-11 Raven", "ScanEagle", "Switchblade"], "reponse": "RQ-4 Global Hawk", "info": "Le Global Hawk vole vers 18 000 m d'altitude."},
+        {"q": "Munition rôdeuse américaine portable, lancée depuis un tube.", "image": "", "choix": ["Switchblade", "Lancet", "RQ-11 Raven", "Black Hornet"], "reponse": "Switchblade", "info": "Ses ailes se déplient à la sortie du tube."},
+        {"q": "Petit drone lancé par catapulte et récupéré en vol par un câble vertical.", "image": "", "choix": ["ScanEagle", "Global Hawk", "Reaper", "Bayraktar TB2"], "reponse": "ScanEagle", "info": "Le ScanEagle est récupéré par le système Skyhook."},
+        {"q": "Mini-drone américain lancé à la main par un soldat.", "image": "", "choix": ["RQ-11 Raven", "MQ-9 Reaper", "RQ-4 Global Hawk", "ScanEagle"], "reponse": "RQ-11 Raven", "info": "Le Raven pèse environ 2 kg."}
+      ]
+    },
+    {
+      "id": "log-otan-difficile",
+      "titre": "La logistique de l'OTAN",
+      "categorie": "logistique", "origine": "otan", "niveau": "difficile",
+      "questions": [
+        {"q": "Véhicule tactique léger blindé d'Oshkosh, qui remplace une partie des Humvee américains.", "image": "", "choix": ["JLTV", "HEMTT", "MRAP MaxxPro", "Unimog"], "reponse": "JLTV", "info": "JLTV : Joint Light Tactical Vehicle."},
+        {"q": "Camion lourd 8x8 d'Oshkosh, utilisé pour transporter carburant, munitions et matériel.", "image": "", "choix": ["HEMTT", "JLTV", "M1070 HET", "HMMWV"], "reponse": "HEMTT", "info": "HEMTT : Heavy Expanded Mobility Tactical Truck."},
+        {"q": "Tracteur américain conçu pour transporter un char de combat sur semi-remorque.", "image": "", "choix": ["M1070 HET", "HEMTT", "JLTV", "Unimog"], "reponse": "M1070 HET", "info": "HET : Heavy Equipment Transporter."},
+        {"q": "Véhicule tout-terrain de Mercedes-Benz, très répandu dans les armées européennes.", "image": "", "choix": ["Unimog", "MAN HX", "HEMTT", "JLTV"], "reponse": "Unimog", "info": "L'Unimog est réputé pour son franchissement exceptionnel."},
+        {"q": "Véhicule 4x4 polyvalent américain apparu dans les années 1980, surnommé Humvee.", "image": "", "choix": ["HMMWV", "JLTV", "Jeep Willys", "M35"], "reponse": "HMMWV", "info": "HMMWV : High Mobility Multipurpose Wheeled Vehicle."}
+      ]
+    },
+    {
+      "id": "cav-cn-difficile",
+      "titre": "Les blindés lourds chinois",
+      "categorie": "cavalerie", "origine": "chine", "niveau": "difficile",
+      "questions": [
+        {"q": "Char de combat principal le plus moderne et le plus lourd de l'armée chinoise, canon de 125 mm.", "image": "", "choix": ["ZTZ-99", "ZTZ-96", "ZTQ-15", "VT-4"], "reponse": "ZTZ-99", "info": "Aussi appelé Type 99."},
+        {"q": "Char léger chinois conçu pour les hauts plateaux comme le Tibet, armé d'un canon de 105 mm.", "image": "", "choix": ["ZTQ-15", "ZTZ-99", "ZTL-11", "ZBD-04"], "reponse": "ZTQ-15", "info": "Aussi appelé Type 15."},
+        {"q": "Canon d'assaut chinois 8x8, armé d'un canon de 105 mm.", "image": "", "choix": ["ZTL-11", "ZBL-08", "ZTQ-15", "ZTZ-96"], "reponse": "ZTL-11", "info": "Le ZTL-11 sert d'appui feu aux brigades sur roues."},
+        {"q": "Char chinois plus ancien et plus simple que le ZTZ-99, mais produit en grand nombre.", "image": "", "choix": ["ZTZ-96", "ZTZ-99", "VT-4", "ZTQ-15"], "reponse": "ZTZ-96", "info": "Le Type 96 forme une grande partie du parc de chars chinois."},
+        {"q": "Char chinois d'exportation, vendu notamment à la Thaïlande et au Pakistan.", "image": "", "choix": ["VT-4", "ZTZ-99", "ZTQ-15", "T-90"], "reponse": "VT-4", "info": "Le VT-4 est aussi connu sous le nom MBT-3000."}
+      ]
+    },
+    {
+      "id": "inf-cn-moyen",
+      "titre": "L'infanterie chinoise",
+      "categorie": "infanterie", "origine": "chine", "niveau": "moyen",
+      "questions": [
+        {"q": "VCI chenillé chinois armé d'un canon de 100 mm et d'un canon de 30 mm.", "image": "", "choix": ["ZBD-04", "ZBL-08", "ZBD-05", "BMP-3"], "reponse": "ZBD-04", "info": "Le ZBD-04 s'inspire de la tourelle du BMP-3 russe."},
+        {"q": "VCI chinois 8x8 armé d'un canon de 30 mm.", "image": "", "choix": ["ZBL-08", "ZBD-04", "ZTL-11", "BTR-82A"], "reponse": "ZBL-08", "info": "Le ZBL-08 (Type 08) équipe les brigades mécanisées sur roues."},
+        {"q": "Véhicule amphibie de l'infanterie de marine chinoise, très rapide sur l'eau.", "image": "", "choix": ["ZBD-05", "ZBD-04", "ZBD-03", "ZBL-08"], "reponse": "ZBD-05", "info": "Le ZBD-05 se soulève sur l'eau comme un hors-bord."},
+        {"q": "Véhicule tactique 4x4 chinois, proche du Humvee.", "image": "", "choix": ["Dongfeng Mengshi", "Tigr", "HMMWV", "ZBL-08"], "reponse": "Dongfeng Mengshi", "info": "Mengshi signifie « guerrier féroce »."},
+        {"q": "Véhicule de combat chenillé des troupes aéroportées chinoises.", "image": "", "choix": ["ZBD-03", "ZBD-05", "BMD-4M", "ZBD-04"], "reponse": "ZBD-03", "info": "Le ZBD-03 peut être largué par parachute."}
+      ]
+    },
+    {
+      "id": "aer-cn-facile",
+      "titre": "Les aéronefs chinois",
+      "categorie": "aeronef", "origine": "chine", "niveau": "facile",
+      "questions": [
+        {"q": "Chasseur furtif bimoteur chinois, avec des plans canards.", "image": "", "choix": ["J-20", "J-10", "Su-57", "F-35"], "reponse": "J-20", "info": "Le J-20 est surnommé « Weilong »."},
+        {"q": "Hélicoptère d'attaque chinois, équipage de 2 en tandem.", "image": "", "choix": ["Z-10", "Z-20", "Mi-24", "Ka-52"], "reponse": "Z-10", "info": "Le Z-10 est produit par Changhe."},
+        {"q": "Avion de transport stratégique chinois à quatre réacteurs.", "image": "", "choix": ["Y-20", "A400M Atlas", "Il-76", "C-17"], "reponse": "Y-20", "info": "Le Y-20 est surnommé « Kunpeng »."},
+        {"q": "Chasseur monomoteur chinois à aile delta et plans canards.", "image": "", "choix": ["J-10", "J-20", "Rafale", "JF-17"], "reponse": "J-10", "info": "Le J-10 est entré en service au milieu des années 2000."},
+        {"q": "Hélicoptère de manœuvre chinois de 10 tonnes, très proche du Black Hawk américain.", "image": "", "choix": ["Z-20", "Z-10", "Mi-8", "Z-8"], "reponse": "Z-20", "info": "Le Z-20 existe aussi en version navale."}
+      ]
+    }
+  ]
+}

@@ -10,51 +10,48 @@ L'appli relit `quizzes.json` à chaque ouverture : dès que le fichier en ligne 
 
 ## Ajouter ou modifier un quiz
 
-Chaque quiz dans `quizzes.json` ressemble à ceci :
+`quizzes.json` contient deux parties.
+
+**1. `vehicules` : la fiche de chaque véhicule**, écrite une seule fois et réutilisée par toutes les questions :
+
+```json
+"Leclerc": {
+  "nom": "Leclerc",
+  "type": "chenilles",
+  "visuel": "Chenilles, tourelle anguleuse et compacte, long canon de 120 mm.",
+  "wiki": "https://fr.wikipedia.org/wiki/Leclerc_(char)",
+  "image": "leclerc.jpg",
+  "credit": "Nom de l'auteur, CC BY-SA 4.0 (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:..."
+}
+```
+
+La photo (`image`) se dépose dans le dossier `images/`. Le crédit de l'auteur s'affiche sous la photo et le lien Wikipédia après la réponse.
+
+**2. `quiz` : la liste des quiz.** Chaque question indique le véhicule dont on montre la photo (`vehicule`) :
 
 ```json
 {
-  "id": "inf-fr-moyen",
-  "titre": "Infanterie française : niveau 2",
-  "categorie": "infanterie",
-  "origine": "france",
-  "niveau": "moyen",
+  "id": "cav-fr-facile",
+  "titre": "Les blindés de la cavalerie française",
+  "categorie": "cavalerie", "origine": "france", "niveau": "facile",
   "questions": [
-    {
-      "q": "Texte de la question",
-      "image": "vbci.jpg",
-      "choix": ["VBCI", "VAB", "Griffon", "AMX-10P"],
-      "reponse": "VBCI",
-      "info": "Explication affichée après la réponse."
-    }
+    {"vehicule": "Leclerc", "q": "Quel est ce véhicule ?", "choix": ["Leclerc", "AMX-30", "AMX-10RC", "Jaguar"], "reponse": "Leclerc", "info": "Explication affichée après la réponse."},
+    {"type": "ouinon", "vehicule": "Leclerc", "q": "Ce véhicule se déplace-t-il sur roues ?", "reponse": "Non", "info": "Le Leclerc est un char à chenilles."}
   ]
 }
 ```
 
-### Question oui/non
-
-Ajoutez `"type": "ouinon"` ; les boutons Oui et Non s'affichent automatiquement, pas besoin de `choix` :
-
-```json
-{"type": "ouinon", "q": "Le VBCI est-il un véhicule à chenilles ?", "image": "", "reponse": "Non", "info": "Le VBCI est un 8x8 à roues."}
-```
-
-Un même quiz peut mélanger questions QCM et questions oui/non.
-
-Valeurs autorisées :
-
-- `categorie` : `infanterie`, `cavalerie`, `genie`, `artillerie`, `logistique`, `aeronef`, `drone`
-- `origine` : `france`, `otan`, `chine`, `russie`
-- `niveau` : `facile`, `moyen`, `difficile`
-
 Règles :
 
+- Facile et moyen : questions d'identification visuelle. Difficile : uniquement l'armement et les capacités.
+- `categorie` : `infanterie`, `cavalerie`, `genie`, `artillerie`, `logistique`, `aeronef`, `drone`. `origine` : `france`, `otan`, `chine`, `russie`. `niveau` : `facile`, `moyen`, `difficile`.
 - `id` doit être unique (il sert à mémoriser le meilleur score).
-- `reponse` doit être écrite **exactement** comme l'un des `choix`.
-- Les choix et les questions sont mélangés automatiquement à chaque partie.
-- `image` est facultatif : mettre le nom d'un fichier déposé dans `images/`, ou `""` pour une question sans photo. Utilisez des photos dont vous avez les droits (photos personnelles, sites de la Défense ou Wikimedia Commons en respectant la licence).
-- Après chaque modification, mettez à jour `"version"` et `"miseAJour"` en haut du fichier : ils s'affichent en bas de l'appli, ce qui permet de vérifier que la mise à jour est bien en ligne.
-- Attention aux virgules entre les blocs : un fichier JSON mal formé empêche l'appli de charger. Vous pouvez le vérifier sur un validateur JSON avant de l'envoyer.
+- QCM : `reponse` doit être écrite exactement comme l'un des 4 `choix`. Oui/non : ajouter `"type": "ouinon"` et `"reponse": "Oui"` ou `"Non"`.
+- Les questions et les choix sont mélangés à chaque partie.
+- N'utiliser que des photos libres de droits (Wikimedia Commons) en indiquant l'auteur et la licence. Ne jamais publier de document à diffusion restreinte.
+- Après chaque modification, mettre à jour `"version"` et `"miseAJour"` en haut du fichier : ces informations s'affichent en bas de l'appli.
+- Attention aux virgules : un fichier JSON mal formé empêche l'appli de se charger.
 
 ## Mettre en ligne et créer le QR code (GitHub Pages, gratuit)
 

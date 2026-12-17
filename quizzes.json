@@ -1,234 +1,2496 @@
 {
-  "version": "1.0",
-  "miseAJour": "2026-12-17",
-  "quiz": [
+ "version": "2.0",
+ "miseAJour": "2026-12-17",
+ "vehicules": {
+  "VBCI": {
+   "nom": "VBCI",
+   "type": "roues",
+   "visuel": "8 roues, caisse haute à flancs plats, petite tourelle avec canon de 25 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/V%C3%A9hicule_blind%C3%A9_de_combat_d%27infanterie",
+   "image": "vbci.jpg",
+   "credit": "Kevin.B, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:VBCI,_nouvelles_couleurs_Arm%C3%A9e_de_Terre_(14_juillet_2021)_(4).jpg"
+  },
+  "Griffon": {
+   "nom": "Griffon",
+   "type": "roues",
+   "visuel": "6 roues, caisse haute et massive, tourelleau téléopéré sur le toit.",
+   "wiki": "https://fr.wikipedia.org/wiki/V%C3%A9hicule_blind%C3%A9_multi-r%C3%B4les",
+   "image": "griffon.jpg",
+   "credit": "Ibex73, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Fin_de_d%C3%A9fil%C3%A9_14_juillet_2022,_Paris_Porte_d%27Orl%C3%A9ans_(1)_14.jpg"
+  },
+  "VAB": {
+   "nom": "VAB",
+   "type": "roues",
+   "visuel": "Caisse en forme de boîte aux angles marqués, nez en pointe, vitres frontales.",
+   "wiki": "https://en.wikipedia.org/wiki/V%C3%A9hicule_de_l%27Avant_Blind%C3%A9",
+   "image": "vab.jpg",
+   "credit": "Ibex73, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Fin_de_d%C3%A9fil%C3%A9_14_juillet_2022,_Paris_Porte_d%27Orl%C3%A9ans_(1)_04.jpg"
+  },
+  "Serval": {
+   "nom": "Serval",
+   "type": "roues",
+   "visuel": "4 roues, plus compact que le Griffon, tourelleau téléopéré sur le toit.",
+   "wiki": "https://fr.wikipedia.org/wiki/VBMR-L_Serval",
+   "image": "serval.jpg",
+   "credit": "Ministère des Armées, Licence Ouverte (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:FSAN0SUX0AAPz70.jpg"
+  },
+  "AMX-10P": {
+   "nom": "AMX-10P",
+   "type": "chenilles",
+   "visuel": "Chenilles, caisse basse, petite tourelle avec canon de 20 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/AMX-10_P",
+   "image": "amx-10p.jpg",
+   "credit": "Auteur non indiqué, CC BY-SA 2.0 fr (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:AMX-10-IMG_1477.jpg"
+  },
+  "Leclerc": {
+   "nom": "Leclerc",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle anguleuse et compacte, long canon de 120 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/Char_Leclerc",
+   "image": "leclerc.jpg",
+   "credit": "Daniel Steger (Lausanne,Switzerland), CC BY-SA 2.5 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Leclerc-openphotonet_PICT6015.JPG"
+  },
+  "AMX-10RC": {
+   "nom": "AMX-10RC",
+   "type": "roues",
+   "visuel": "6 roues, caisse basse, tourelle avec canon de 105 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/AMX-10_RC",
+   "image": "amx-10rc.jpg",
+   "credit": "davric, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:AMX-10-RC.JPG"
+  },
+  "Jaguar": {
+   "nom": "Jaguar",
+   "type": "roues",
+   "visuel": "6 roues, caisse très anguleuse, lanceur de missiles sur le côté de la tourelle.",
+   "wiki": "https://fr.wikipedia.org/wiki/Engin_blind%C3%A9_de_reconnaissance_et_de_combat",
+   "image": "jaguar.jpg",
+   "credit": "Domenjod, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:EBRC_JAGUAR4.jpg"
+  },
+  "VBL": {
+   "nom": "VBL",
+   "type": "roues",
+   "visuel": "Très petit 4x4 blindé, caisse basse, arme sur le toit.",
+   "wiki": "https://en.wikipedia.org/wiki/V%C3%A9hicule_Blind%C3%A9_L%C3%A9ger",
+   "image": "vbl.jpg",
+   "credit": "Kevin.B, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:VBL,_nouvelles_couleurs_Arm%C3%A9e_de_Terre_(14_juillet_2021)_(2).jpg"
+  },
+  "AMX-30": {
+   "nom": "AMX-30",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle arrondie, canon de 105 mm, 5 galets.",
+   "wiki": "https://fr.wikipedia.org/wiki/AMX-30",
+   "image": "amx-30.jpg",
+   "credit": "Auteur non indiqué, CC BY-SA 2.0 fr (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Amx30_025.jpg"
+  },
+  "ERC-90 Sagaie": {
+   "nom": "ERC-90 Sagaie",
+   "type": "roues",
+   "visuel": "6 roues, petite caisse basse, tourelle avec canon de 90 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/ERC-90_Sagaie",
+   "image": "erc-90-sagaie.jpg",
+   "credit": "Pierre Delattre, CC BY-SA 2.0 fr (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:ERC-90_Sagaie_008_FR.JPG"
+  },
+  "AMX-13": {
+   "nom": "AMX-13",
+   "type": "chenilles",
+   "visuel": "Petit char léger à chenilles, tourelle placée à l'arrière de la caisse.",
+   "wiki": "https://fr.wikipedia.org/wiki/AMX-13",
+   "image": "amx-13.jpg",
+   "credit": "FaceMePLS from The Hague, The Netherlands, CC BY 2.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:AMX_13_(17264395602).jpg"
+  },
+  "CAESAR": {
+   "nom": "CAESAR",
+   "type": "roues",
+   "visuel": "Camion 6x6 portant un long tube de 155 mm à l'arrière.",
+   "wiki": "https://fr.wikipedia.org/wiki/CAESAR_%28artillerie%29",
+   "image": "caesar.jpg",
+   "credit": "Sgt. 1st Class Mikki Sprenkle, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:French_Caesar_self-propelled_howitzer_in_Iraq.jpg"
+  },
+  "LRU": {
+   "nom": "LRU",
+   "type": "chenilles",
+   "visuel": "Chenilles, cabine à l'avant et gros caisson lance-roquettes à l'arrière (photo : M270 américain, dont dérive le LRU).",
+   "wiki": "https://en.wikipedia.org/wiki/M270_Multiple_Launch_Rocket_System",
+   "image": "lru.jpg",
+   "credit": "Auteur non indiqué, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:M270A1_Multiple_Launch_Rocket_System_South_Dakota_ANG.jpg"
+  },
+  "Mistral": {
+   "nom": "Mistral",
+   "type": "autre",
+   "visuel": "Missile sol-air léger servi par un tireur depuis un poste de tir.",
+   "wiki": "https://en.wikipedia.org/wiki/Mistral_%28missile%29",
+   "image": "mistral.jpg",
+   "credit": "Admiralis-generalis-Aladeen, CC0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Mistral_Atlas_launcher_of_the_Hungarian_Armed_Forces_cropped.jpg"
+  },
+  "MO 120 RT": {
+   "nom": "MO 120 RT",
+   "type": "autre",
+   "visuel": "Mortier tracté sur deux roues, long tube.",
+   "wiki": "https://en.wikipedia.org/wiki/Mortier_120_mm_Ray%C3%A9_Tract%C3%A9_Mod%C3%A8le_F1",
+   "image": "mo-120-rt.jpg",
+   "credit": "Audiovisuele Dienst Koninklijke Landmacht (AVDKL), CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Dutch_Brandt_120_mm_MO-120-RT_HB_Ray%C3%A9_Mortar.jpg"
+  },
+  "AUF1": {
+   "nom": "AUF1",
+   "type": "chenilles",
+   "visuel": "Chenilles, grosse tourelle carrée avec canon de 155 mm, châssis d'AMX-30.",
+   "wiki": "https://fr.wikipedia.org/wiki/AMX_AuF1",
+   "image": "auf1.jpg",
+   "credit": "SGT Brian Gavin, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:AMX_AuF1,_40e_r%C3%A9giment_d%27artillerie,_Implementation_Force,_1996.jpg"
+  },
+  "EBG": {
+   "nom": "EBG",
+   "type": "chenilles",
+   "visuel": "Chenilles, lame et bras articulé, châssis d'AMX-30.",
+   "wiki": "https://fr.wikipedia.org/wiki/Engin_blind%C3%A9_du_g%C3%A9nie",
+   "image": "ebg.jpg",
+   "credit": "David Monniaux, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:20060714_defile_blindes_p1040887.jpg"
+  },
+  "SPRAT": {
+   "nom": "SPRAT",
+   "type": "roues",
+   "visuel": "Camion portant une travée de pont repliée sur le dos."
+  },
+  "Buffalo": {
+   "nom": "Buffalo",
+   "type": "roues",
+   "visuel": "Très grand 6x6 à caisse haute, bras articulé à l'avant.",
+   "wiki": "https://en.wikipedia.org/wiki/Buffalo_%28mine_protected_vehicle%29",
+   "image": "buffalo.jpg",
+   "credit": "Tech. Sgt. Jorge Intriago, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:A_U.S._Army_Buffalo_explosive_device_detection_vehicle,_assigned_to_1221st_Route_Clearance_Company,_South_Carolina_Army_National_Guard,_digs_up_an_improvised_explosive_device_(IED)_during_route_clearance_140624-Z-XH297-029.jpg"
+  },
+  "PFM": {
+   "nom": "PFM",
+   "type": "autre",
+   "visuel": "Modules de pont flottants assemblés sur l'eau.",
+   "wiki": "https://fr.wikipedia.org/wiki/Pont_flottant_motoris%C3%A9",
+   "image": "pfm.jpg",
+   "credit": "Wikimedia Commons user TheBernFiles., Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Schwimmbr%C3%BCcke_95.jpg"
+  },
+  "EFA": {
+   "nom": "EFA",
+   "type": "roues",
+   "visuel": "Engin amphibie à roues, avec flotteurs qui se déploient sur l'eau.",
+   "wiki": "https://fr.wikipedia.org/wiki/Engin_de_franchissement_de_l%27avant",
+   "image": "efa.jpg",
+   "credit": "Auteur non indiqué, CC BY-SA 1.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:French_army_EFA_DSC00859.jpg"
+  },
+  "Rafale": {
+   "nom": "Rafale",
+   "type": "avion",
+   "visuel": "Bimoteur, aile delta, plans canards près du cockpit.",
+   "wiki": "https://fr.wikipedia.org/wiki/Dassault_Rafale",
+   "image": "rafale.jpg",
+   "credit": "Tonio spots, CC0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Rafale_B.jpg"
+  },
+  "Tigre": {
+   "nom": "Tigre",
+   "type": "heli",
+   "visuel": "Hélicoptère fin, deux places en tandem, ailettes porte-armes.",
+   "wiki": "https://fr.wikipedia.org/wiki/Eurocopter_EC665_Tigre",
+   "image": "tigre.jpg",
+   "credit": "Alan Lebeda, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:20170810034242!Eurocopter_EC-665_Tiger_UHT,_Germany_-_Army_AN1547188_(2).jpg"
+  },
+  "Caïman": {
+   "nom": "Caïman",
+   "type": "heli",
+   "visuel": "Hélicoptère à cabine large et porte latérale coulissante.",
+   "wiki": "https://fr.wikipedia.org/wiki/NHIndustries_NH90",
+   "image": "ca-man.jpg",
+   "credit": "Antonin JLY, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:NHindustrie_NH90_Ca%C3%AFman_Marine_de_la_31F_bas%C3%A9_%C3%A0_Hy%C3%A8res.jpg"
+  },
+  "A400M Atlas": {
+   "nom": "A400M Atlas",
+   "type": "avion",
+   "visuel": "Gros avion à aile haute, 4 hélices à pales recourbées.",
+   "wiki": "https://fr.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "image": "a400m-atlas.jpg",
+   "credit": "Julian Herzog (Website), CC BY 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Luftwaffe_Airbus_A400M_54-21_Royal_International_Air_Tattoo_2025_03.jpg"
+  },
+  "Mirage 2000": {
+   "nom": "Mirage 2000",
+   "type": "avion",
+   "visuel": "Monomoteur à aile delta, sans plans canards.",
+   "wiki": "https://fr.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "image": "mirage-2000.jpg",
+   "credit": "SRA GREG L. DAVIS, USAF, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Mirage_2000C_in-flight_2_(cropped).jpg"
+  },
+  "Patroller": {
+   "nom": "Patroller",
+   "type": "drone",
+   "visuel": "Silhouette de motoplaneur avec une longue aile droite.",
+   "wiki": "https://fr.wikipedia.org/wiki/Safran_Patroller",
+   "image": "patroller.jpg",
+   "credit": "Gervaisjc, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Safran_Patroller_au_salon_du_Bourget_2019.jpg"
+  },
+  "MQ-9 Reaper": {
+   "nom": "MQ-9 Reaper",
+   "type": "drone",
+   "visuel": "Longue aile droite, hélice à l'arrière, empennage en Y.",
+   "wiki": "https://fr.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+   "image": "mq-9-reaper.jpg",
+   "credit": "U.S. Air Force photo by Paul Ridgeway, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_-_090609-F-0000M-777.JPG"
+  },
+  "Black Hornet": {
+   "nom": "Black Hornet",
+   "type": "drone",
+   "visuel": "Minuscule hélicoptère qui tient dans la main.",
+   "wiki": "https://en.wikipedia.org/wiki/Teledyne_FLIR_Black_Hornet",
+   "image": "black-hornet.jpg",
+   "credit": "Richard Watt, OGL v1.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_Hornet_Nano_Helicopter_UAV.jpg"
+  },
+  "Eurodrone": {
+   "nom": "Eurodrone",
+   "type": "drone",
+   "visuel": "Grand drone bimoteur à hélices arrière.",
+   "wiki": "https://fr.wikipedia.org/wiki/Eurodrone",
+   "image": "eurodrone.jpg",
+   "credit": "DeffiSK, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:EuroMALE_ILA_2018_(01).jpg"
+  },
+  "SDTI": {
+   "nom": "SDTI",
+   "type": "drone",
+   "visuel": "Aile delta et hélice à l'arrière, lancé par catapulte.",
+   "wiki": "https://fr.wikipedia.org/wiki/Sagem_Sperwer",
+   "image": "sdti.jpg",
+   "credit": "David Monniaux, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:SPERWER_B_P1220856.jpg"
+  },
+  "T-72": {
+   "nom": "T-72",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle basse en dôme, 6 grands galets, canon de 125 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/T-72",
+   "image": "t-72.jpg",
+   "credit": "Dmitriy Fomin from Moscow, Russia, CC BY 2.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:T-72_B3_(27053439397).jpg"
+  },
+  "T-90": {
+   "nom": "T-90",
+   "type": "chenilles",
+   "visuel": "Proche du T-72 mais avec une tourelle plus anguleuse et des équipements sur les côtés du canon.",
+   "wiki": "https://fr.wikipedia.org/wiki/T-90",
+   "image": "t-90.jpg",
+   "credit": "Виталий Кузьмин ( http://vitalykuzmin.net/?q=node/450 ), CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:T90-0010.jpg"
+  },
+  "T-80": {
+   "nom": "T-80",
+   "type": "chenilles",
+   "visuel": "Proche du T-72, mais avec des galets plus petits et des rouleaux porteurs.",
+   "wiki": "https://fr.wikipedia.org/wiki/T-80",
+   "image": "t-80.jpg",
+   "credit": "Ministry of Defence of the Russian Federation, CC BY 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:T-80BVM.jpg"
+  },
+  "T-14": {
+   "nom": "T-14",
+   "type": "chenilles",
+   "visuel": "Caisse très haute, 7 galets, tourelle anguleuse sans équipage.",
+   "wiki": "https://fr.wikipedia.org/wiki/T-14_Armata",
+   "image": "t-14.jpg",
+   "credit": "Vitaly V. Kuzmin, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:9may2015Moscow-01.jpg"
+  },
+  "T-55": {
+   "nom": "T-55",
+   "type": "chenilles",
+   "visuel": "Tourelle ronde en forme de poêle, 5 galets espacés.",
+   "wiki": "https://fr.wikipedia.org/wiki/T-54",
+   "image": "t-55.jpg",
+   "credit": "Unknown authorUnknown author, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_a_T-54_tank.JPEG"
+  },
+  "BMP-2": {
+   "nom": "BMP-2",
+   "type": "chenilles",
+   "visuel": "Chenilles, nez en pointe, tourelle avec canon fin de 30 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/BMP-2",
+   "image": "bmp-2.jpg",
+   "credit": "Евгений Кель (Yevgeny Kel), CC BY 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:BMP-2_of_Russian_Ground_Forces.jpg"
+  },
+  "BTR-82A": {
+   "nom": "BTR-82A",
+   "type": "roues",
+   "visuel": "8 roues, coque en forme de bateau, petite tourelle.",
+   "wiki": "https://fr.wikipedia.org/wiki/BTR-80",
+   "image": "btr-82a.jpg",
+   "credit": "Vitaly V. Kuzmin, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:VVday2015_31.jpg"
+  },
+  "BMP-3": {
+   "nom": "BMP-3",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle avec un gros canon de 100 mm et un canon de 30 mm côte à côte.",
+   "wiki": "https://fr.wikipedia.org/wiki/BMP-3",
+   "image": "bmp-3.jpg",
+   "credit": "Vitaly V. Kuzmin, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:BMP-3_0024_copy.jpg"
+  },
+  "BMD-4M": {
+   "nom": "BMD-4M",
+   "type": "chenilles",
+   "visuel": "Petit véhicule chenillé bas, tourelle de type BMP-3.",
+   "wiki": "https://fr.wikipedia.org/wiki/BMD-4",
+   "image": "bmd-4m.jpg",
+   "credit": "Vitaly V. Kuzmin, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Army2016demo-013.jpg"
+  },
+  "Tigr": {
+   "nom": "Tigr",
+   "type": "roues",
+   "visuel": "4x4 blindé au capot long et à cabine haute.",
+   "wiki": "https://fr.wikipedia.org/wiki/GAZ_2330_TIGR",
+   "image": "tigr.jpg",
+   "credit": "VOA, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Arm%C3%A9e_russe_Koban%C3%A91.jpg"
+  },
+  "2S19 Msta-S": {
+   "nom": "2S19 Msta-S",
+   "type": "chenilles",
+   "visuel": "Chenilles, grosse tourelle avec long canon de 152 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/2S19_Msta-S",
+   "image": "2s19-msta-s.jpg",
+   "credit": "Vitaly V. Kuzmin, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:AlabinoTraining0904-34.jpg"
+  },
+  "BM-21 Grad": {
+   "nom": "BM-21 Grad",
+   "type": "roues",
+   "visuel": "Camion portant un bloc de 40 tubes à l'arrière.",
+   "wiki": "https://fr.wikipedia.org/wiki/BM-21_Grad",
+   "image": "bm-21-grad.jpg",
+   "credit": "Dmitry A. Mottl, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Rocket_launcher_BM-21_%22Grad%22_on_Ural-375D_chassis.jpg"
+  },
+  "TOS-1A": {
+   "nom": "TOS-1A",
+   "type": "chenilles",
+   "visuel": "Châssis de char portant un gros caisson de tubes lance-roquettes.",
+   "wiki": "https://fr.wikipedia.org/wiki/TOS-1",
+   "image": "tos-1a.jpg",
+   "credit": "ru:Участник:Goodvint, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%9E%D0%A1-1%D0%90_%D0%91%D1%83%D1%80%D0%B0%D1%82%D0%B8%D0%BD%D0%BE_%D0%BD%D0%B0_%D1%80%D0%B5%D0%BF%D0%B5%D1%82%D0%B8%D1%86%D0%B8%D0%B8_%D0%BF%D0%B0%D1%80%D0%B0%D0%B4%D0%B0_4.5.2010.jpg"
+  },
+  "Iskander-M": {
+   "nom": "Iskander-M",
+   "type": "roues",
+   "visuel": "Gros camion 8x8 portant deux missiles.",
+   "wiki": "https://fr.wikipedia.org/wiki/9K720_Iskander",
+   "image": "iskander-m.jpg",
+   "credit": "Vitaly V. Kuzmin, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Army2016demo-075.jpg"
+  },
+  "2S7 Pion": {
+   "nom": "2S7 Pion",
+   "type": "chenilles",
+   "visuel": "Chenilles, énorme canon sans tourelle, bêche à l'arrière.",
+   "wiki": "https://fr.wikipedia.org/wiki/2S7_Pion",
+   "image": "2s7-pion.jpg",
+   "credit": "One half 3544, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:2s7_pion.jpg"
+  },
+  "Ka-52": {
+   "nom": "Ka-52",
+   "type": "heli",
+   "visuel": "Deux rotors superposés, pas de rotor de queue, pilotes côte à côte.",
+   "wiki": "https://fr.wikipedia.org/wiki/Kamov_Ka-52",
+   "image": "ka-52.jpg",
+   "credit": "Aeroprints.com, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:96_Yellow_Kamov_Ka-52_Russian_Air_Force_(8019185312).jpg"
+  },
+  "Mi-24": {
+   "nom": "Mi-24",
+   "type": "heli",
+   "visuel": "Deux verrières en bulle l'une derrière l'autre, ailettes porte-armes.",
+   "wiki": "https://fr.wikipedia.org/wiki/Mil_Mi-24",
+   "image": "mi-24.jpg",
+   "credit": "FOX 52, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Mil_Mi-24D_(centered).jpg"
+  },
+  "Su-34": {
+   "nom": "Su-34",
+   "type": "avion",
+   "visuel": "Nez aplati en bec de canard, pilotes côte à côte, double dérive.",
+   "wiki": "https://fr.wikipedia.org/wiki/Soukho%C3%AF_Su-34",
+   "image": "su-34.jpg",
+   "credit": "Alex Beltyukov, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Refuelling_a_Sukhoi_Su-34_(cropped).jpg"
+  },
+  "Su-57": {
+   "nom": "Su-57",
+   "type": "avion",
+   "visuel": "Chasseur furtif, double dérive, entrées d'air sous le fuselage.",
+   "wiki": "https://fr.wikipedia.org/wiki/Soukho%C3%AF_Su-57",
+   "image": "su-57.jpg",
+   "credit": "Anna Zvereva from Tallinn, Estonia, CC BY-SA 2.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Sukhoi_Design_Bureau,_054,_Sukhoi_Su-57_(49581306507).jpg"
+  },
+  "Mi-8": {
+   "nom": "Mi-8",
+   "type": "heli",
+   "visuel": "Cabine large, deux turbines sur le toit, rotor à 5 pales.",
+   "wiki": "https://fr.wikipedia.org/wiki/Mil_Mi-8",
+   "image": "mi-8.jpg",
+   "credit": "Alex Beltyukov, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Mil_Mi-8MTV-5_Beltyukov-1.jpg"
+  },
+  "Orlan-10": {
+   "nom": "Orlan-10",
+   "type": "drone",
+   "visuel": "Petit drone à aile haute et hélice à l'avant.",
+   "wiki": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "image": "orlan-10.jpg",
+   "credit": "Mike1979 Russia, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Orlan-10_UAV_Army-2022_2022-08-20_2475.jpg"
+  },
+  "Lancet": {
+   "nom": "Lancet",
+   "type": "drone",
+   "visuel": "Corps fin avec deux jeux d'ailes en X.",
+   "wiki": "https://en.wikipedia.org/wiki/ZALA_Lancet",
+   "image": "lancet.jpg",
+   "credit": "Nickel nitride, CC0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:ZALA_Lancet_1.jpg"
+  },
+  "Geran-2": {
+   "nom": "Geran-2",
+   "type": "drone",
+   "visuel": "Aile delta, petites dérives en bout d'aile, hélice à l'arrière.",
+   "wiki": "https://en.wikipedia.org/wiki/HESA_Shahed_136",
+   "image": "geran-2.jpg",
+   "credit": "Mohammadreza Jabbari, CC BY 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_(33).jpg"
+  },
+  "Forpost": {
+   "nom": "Forpost",
+   "type": "drone",
+   "visuel": "Double poutre de queue et hélice à l'arrière (photo : Searcher israélien, son modèle d'origine).",
+   "wiki": "https://en.wikipedia.org/wiki/IAI_Searcher",
+   "image": "forpost.jpg",
+   "credit": "Itayba, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:IAI-Searcher1.jpg"
+  },
+  "Orion": {
+   "nom": "Orion",
+   "type": "drone",
+   "visuel": "Grand drone à aile droite fine et longue.",
+   "wiki": "https://en.wikipedia.org/wiki/Kronshtadt_Orion",
+   "image": "orion.jpg",
+   "credit": "Nickel nitride, CC0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Army-2020-209.JPG"
+  },
+  "Leopard 2": {
+   "nom": "Leopard 2",
+   "type": "chenilles",
+   "visuel": "Chenilles, 7 galets, tourelle anguleuse, canon de 120 mm.",
+   "wiki": "https://fr.wikipedia.org/wiki/Leopard_2",
+   "image": "leopard-2.jpg",
+   "credit": "Bundeswehr-Fotos, CC BY 2.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Leopard_2_A5_der_Bundeswehr.jpg"
+  },
+  "M1 Abrams": {
+   "nom": "M1 Abrams",
+   "type": "chenilles",
+   "visuel": "Tourelle très large et plate, 7 galets, arrière massif.",
+   "wiki": "https://fr.wikipedia.org/wiki/M1_Abrams",
+   "image": "m1-abrams.jpg",
+   "credit": "Defensiebladen, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Zware_amerikaanse_tank,_de_M-1_Abrams_uitgerust_met_een_120_mm_kanon_en_moderne_richtmiddelen.jpg"
+  },
+  "Challenger 2": {
+   "nom": "Challenger 2",
+   "type": "chenilles",
+   "visuel": "Tourelle très plate et anguleuse, 6 galets, jupes latérales.",
+   "wiki": "https://fr.wikipedia.org/wiki/FV4034_Challenger_2",
+   "image": "challenger-2.jpg",
+   "credit": "Graeme Main, OGL v1.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Challenger_2_Main_Battle_Tank_patrolling_outside_Basra,_Iraq_MOD_45148325.jpg"
+  },
+  "Ariete": {
+   "nom": "Ariete",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle anguleuse proche de celle du Leopard 2.",
+   "wiki": "https://fr.wikipedia.org/wiki/Ariete_%28char_de_combat%29",
+   "image": "ariete.jpg",
+   "credit": "7th Army Training Command from Grafenwoehr, Germany, CC BY 2.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:SETC_Italy_(26951680826).jpg"
+  },
+  "Leopard 1": {
+   "nom": "Leopard 1",
+   "type": "chenilles",
+   "visuel": "Chenilles, 7 galets, canon de 105 mm, silhouette plus légère que le Leopard 2.",
+   "wiki": "https://fr.wikipedia.org/wiki/Leopard_1",
+   "image": "leopard-1.jpg",
+   "credit": "Rainer Lippert, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Leopard_1A5.jpg"
+  },
+  "M142 HIMARS": {
+   "nom": "M142 HIMARS",
+   "type": "roues",
+   "visuel": "Camion 6x6 avec un seul caisson de roquettes à l'arrière.",
+   "wiki": "https://fr.wikipedia.org/wiki/M142_HIMARS",
+   "image": "m142-himars.jpg",
+   "credit": "U.S. Army photo, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:HIMARS_-_missile_launched.jpg"
+  },
+  "M270 MLRS": {
+   "nom": "M270 MLRS",
+   "type": "chenilles",
+   "visuel": "Chenilles, caisson double de roquettes à l'arrière.",
+   "wiki": "https://en.wikipedia.org/wiki/M270_Multiple_Launch_Rocket_System",
+   "image": "m270-mlrs.jpg",
+   "credit": "Auteur non indiqué, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:M270A1_Multiple_Launch_Rocket_System_South_Dakota_ANG.jpg"
+  },
+  "PzH 2000": {
+   "nom": "PzH 2000",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle très volumineuse, canon très long.",
+   "wiki": "https://fr.wikipedia.org/wiki/Panzerhaubitze_2000",
+   "image": "pzh-2000.jpg",
+   "credit": "Photo by Quistnix, CC BY 2.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:PzH2000_houwitser.jpg"
+  },
+  "M109": {
+   "nom": "M109",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle large, canon plus court avec frein de bouche.",
+   "wiki": "https://en.wikipedia.org/wiki/M109_howitzer",
+   "image": "m109.jpg",
+   "credit": "Staff Sgt. Richard Wrigley, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Kings_of_battle_keep_the_fire;_1-9_FA_fires_its_last_rounds_140910-A-CW513-046.jpg"
+  },
+  "Archer": {
+   "nom": "Archer",
+   "type": "roues",
+   "visuel": "Camion articulé 6x6, canon replié sur la cabine en transport.",
+   "wiki": "https://en.wikipedia.org/wiki/Archer_artillery_system",
+   "image": "archer.jpg",
+   "credit": "Ibaril, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Archerside_commons.jpg"
+  },
+  "Bayraktar TB2": {
+   "nom": "Bayraktar TB2",
+   "type": "drone",
+   "visuel": "Drone fin, empennage en V inversé, hélice à l'arrière.",
+   "wiki": "https://fr.wikipedia.org/wiki/Bayraktar_TB2",
+   "image": "bayraktar-tb2.jpg",
+   "credit": "Defence research forum, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:TB_2_attack_drone_of_Bangladesh_army.jpg"
+  },
+  "RQ-4 Global Hawk": {
+   "nom": "RQ-4 Global Hawk",
+   "type": "drone",
+   "visuel": "Très grand drone, réacteur sur le dos, nez bombé.",
+   "wiki": "https://fr.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
+   "image": "rq-4-global-hawk.jpg",
+   "credit": "U.S. Air Force photo by Bobbi Zapka, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Global_Hawk_1.jpg"
+  },
+  "Switchblade": {
+   "nom": "Switchblade",
+   "type": "drone",
+   "visuel": "Petite munition tubulaire dont les ailes se déplient.",
+   "wiki": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade",
+   "image": "switchblade.jpg",
+   "credit": "U.S. Army AMRDEC Public Affairs, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Switchblade_300_launch.jpg"
+  },
+  "ScanEagle": {
+   "nom": "ScanEagle",
+   "type": "drone",
+   "visuel": "Petit drone sans queue, ailes en flèche avec bouts relevés.",
+   "wiki": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "image": "scaneagle.jpg",
+   "credit": "U.S. Navy photo /Released, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:US_Navy_1005268-N-RC844-159_A_Scan_Eagle_Unmanned_Aerial_Vehicle_(UAV).jpg"
+  },
+  "RQ-11 Raven": {
+   "nom": "RQ-11 Raven",
+   "type": "drone",
+   "visuel": "Petit drone à aile haute droite, lancé à la main.",
+   "wiki": "https://en.wikipedia.org/wiki/AeroVironment_RQ-11_Raven",
+   "image": "rq-11-raven.jpg",
+   "credit": "Public Affairs Alejandro Peña, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:RQ-11B_Raven_Blackfoot_Company,_1st_Battalion,_501st_Parachute_Infantry_Regiment,_4th_Infantry_Brigade_Combat_Team_(Airborne),_25th_Infantry_Division_Base_Elmendorf-Richardson,_Alaska_(cropped).jpg"
+  },
+  "JLTV": {
+   "nom": "JLTV",
+   "type": "roues",
+   "visuel": "4x4 blindé haut et anguleux, capot proéminent.",
+   "wiki": "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle",
+   "image": "jltv.jpg",
+   "credit": "https://oshkoshdefense.com/photo-gallery/?category=Vehicles, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:L-ATV_4.jpg"
+  },
+  "HEMTT": {
+   "nom": "HEMTT",
+   "type": "roues",
+   "visuel": "Gros camion à 4 essieux, cabine large.",
+   "wiki": "https://en.wikipedia.org/wiki/Heavy_Expanded_Mobility_Tactical_Truck",
+   "image": "hemtt.jpg",
+   "credit": "Staff Sgt. Charles Rivezzo, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:HEMTT_M1120A4_in_B-kit_configuration.jpg"
+  },
+  "M1070 HET": {
+   "nom": "M1070 HET",
+   "type": "roues",
+   "visuel": "Tracteur à 4 essieux tirant une semi-remorque porte-char.",
+   "wiki": "https://en.wikipedia.org/wiki/Oshkosh_M1070",
+   "image": "m1070-het.jpg",
+   "credit": "Sean Chang, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Army.mil-61286-2010-01-12-100156.jpg"
+  },
+  "Unimog": {
+   "nom": "Unimog",
+   "type": "roues",
+   "visuel": "Camion compact à cabine avancée et grandes roues.",
+   "wiki": "https://en.wikipedia.org/wiki/Unimog",
+   "image": "unimog.jpg",
+   "credit": "© Ra Boe / Wikipedia, CC BY-SA 3.0 de (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz-Museum_2015-01_by-RaBoe_187.jpg"
+  },
+  "HMMWV": {
+   "nom": "HMMWV",
+   "type": "roues",
+   "visuel": "4x4 très large et bas, capot plat.",
+   "wiki": "https://fr.wikipedia.org/wiki/Humvee",
+   "image": "hmmwv.jpg",
+   "credit": "U.S. Navy photo By Photographers Mate 3rd Class Shawn Hussong, Public domain (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:060322-N-5438H-018_U.S._Army_soldiers_assigned_to_the_Bravo_Battery_3rd_Battalion_320th_Field_Artillery_Regiment_along_with_Iraq_Army_soldiers_from_the_1st_Battalion_1st_Brigade_4th_Division_perform_a_routine_patrol.jpg"
+  },
+  "ZTZ-99": {
+   "nom": "ZTZ-99",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle avec blindage avant en flèche, canon de 125 mm.",
+   "wiki": "https://en.wikipedia.org/wiki/Type_99_tank",
+   "image": "ztz-99.jpg",
+   "credit": "Tyg728, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:ZTZ-99A_tank_front_20170902.jpg"
+  },
+  "ZTQ-15": {
+   "nom": "ZTQ-15",
+   "type": "chenilles",
+   "visuel": "Char compact et léger, tourelle anguleuse, canon de 105 mm.",
+   "wiki": "https://en.wikipedia.org/wiki/Type_15_tank",
+   "image": "ztq-15.jpg",
+   "credit": "颐园居, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Type_15_tank_20221020.jpg"
+  },
+  "ZTL-11": {
+   "nom": "ZTL-11",
+   "type": "roues",
+   "visuel": "8 roues, tourelle de char avec canon de 105 mm.",
+   "image": "ztl-11.jpg",
+   "credit": "Tyg728, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:ZTL-11_Assault_Vehicle_20170919.jpg"
+  },
+  "ZTZ-96": {
+   "nom": "ZTZ-96",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle basse proche de celle du T-72, avec blindage ajouté.",
+   "wiki": "https://en.wikipedia.org/wiki/Type_96_tank",
+   "image": "ztz-96.jpg",
+   "credit": "Vitaly V. Kuzmin, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:TankBiathlon2017Individual-02.jpg"
+  },
+  "VT-4": {
+   "nom": "VT-4",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle anguleuse à blindage modulaire.",
+   "wiki": "https://en.wikipedia.org/wiki/VT-4",
+   "image": "vt-4.jpg",
+   "credit": "Mztourist, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:NORINCO_VT-4_at_IDEX_2017.jpg"
+  },
+  "ZBD-04": {
+   "nom": "ZBD-04",
+   "type": "chenilles",
+   "visuel": "Chenilles, tourelle de type BMP-3 (canons de 100 et 30 mm).",
+   "wiki": "https://en.wikipedia.org/wiki/ZBD-04",
+   "image": "zbd-04.jpg",
+   "credit": "Tyg728, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:ZBD-04A_IFV_20170716.jpg"
+  },
+  "ZBL-08": {
+   "nom": "ZBL-08",
+   "type": "roues",
+   "visuel": "8 roues, coque anguleuse, tourelle avec canon de 30 mm.",
+   "wiki": "https://en.wikipedia.org/wiki/Type_08",
+   "image": "zbl-08.jpg",
+   "credit": "Ministry of Defence of the Russian Federation, CC BY 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:ZBL-08.jpg"
+  },
+  "ZBD-05": {
+   "nom": "ZBD-05",
+   "type": "chenilles",
+   "visuel": "Engin amphibie à chenilles, avant plat et allongé.",
+   "wiki": "https://en.wikipedia.org/wiki/Type_05_amphibious_fighting_vehicle",
+   "image": "zbd-05.jpg",
+   "credit": "Ministry of Defence of the Russian Federation, CC BY 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Chinese_ZBD-05.jpg"
+  },
+  "Dongfeng Mengshi": {
+   "nom": "Dongfeng Mengshi",
+   "type": "roues",
+   "visuel": "4x4 large et bas, proche du Humvee.",
+   "wiki": "https://en.wikipedia.org/wiki/Dongfeng_Mengshi",
+   "image": "dongfeng-mengshi.jpg",
+   "credit": "Thehistorianisaac, CC0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:CSK181.jpg"
+  },
+  "ZBD-03": {
+   "nom": "ZBD-03",
+   "type": "chenilles",
+   "visuel": "Petit véhicule chenillé bas, conçu pour être parachuté.",
+   "wiki": "https://en.wikipedia.org/wiki/ZBD-03",
+   "image": "zbd-03.jpg",
+   "credit": "Альберт Авагин (Albert Avagin)., CC BY 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:AirbornePlatoon2018-50.jpg"
+  },
+  "J-20": {
+   "nom": "J-20",
+   "type": "avion",
+   "visuel": "Grand chasseur furtif, plans canards, double dérive.",
+   "wiki": "https://fr.wikipedia.org/wiki/Chengdu_J-20",
+   "image": "j-20.jpg",
+   "credit": "Alert5, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:J-20_at_Airshow_China_2016.jpg"
+  },
+  "Z-10": {
+   "nom": "Z-10",
+   "type": "heli",
+   "visuel": "Hélicoptère fin, deux places en tandem, ailettes porte-armes.",
+   "wiki": "https://en.wikipedia.org/wiki/Changhe_Z-10",
+   "image": "z-10.jpg",
+   "credit": "3GO*CHN-405/mjordan_6, CC BY-SA 3.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:PLAAF_Changhe_WZ-10_-_Jordan.jpg"
+  },
+  "Y-20": {
+   "nom": "Y-20",
+   "type": "avion",
+   "visuel": "Quadriréacteur à aile haute, empennage en T.",
+   "wiki": "https://fr.wikipedia.org/wiki/Xian_Y-20",
+   "image": "y-20.jpg",
+   "credit": "wc, CC BY-SA 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Xian_Y-20_at_the_2014_Zhuhai_Air_Show.jpg"
+  },
+  "J-10": {
+   "nom": "J-10",
+   "type": "avion",
+   "visuel": "Monoréacteur, aile delta et plans canards, entrée d'air sous le fuselage.",
+   "wiki": "https://fr.wikipedia.org/wiki/Chengdu_J-10",
+   "image": "j-10.jpg",
+   "credit": "乘号同学, CC0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:PLAAF_J-10B_with_PL-12_and_PL-8B_at_ZhuHai_Air_Show_2018.jpg"
+  },
+  "Z-20": {
+   "nom": "Z-20",
+   "type": "heli",
+   "visuel": "Hélicoptère de transport à la silhouette proche du Black Hawk.",
+   "wiki": "https://fr.wikipedia.org/wiki/Harbin_Z-20",
+   "image": "z-20.jpg",
+   "credit": "China News Service, CC BY 4.0 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Z-20_Airshow_China_2022_fly.jpg"
+  }
+ },
+ "quiz": [
+  {
+   "id": "inf-fr-facile",
+   "titre": "Les blindés de l'infanterie française",
+   "categorie": "infanterie",
+   "origine": "france",
+   "niveau": "facile",
+   "questions": [
     {
-      "id": "inf-fr-facile",
-      "titre": "Les blindés de l'infanterie française",
-      "categorie": "infanterie", "origine": "france", "niveau": "facile",
-      "questions": [
-        {"q": "Blindé 8x8 armé d'un canon de 25 mm, il transporte un groupe de combat de 9 fantassins. Il équipe l'infanterie depuis 2008.", "image": "", "choix": ["VBCI", "VAB", "Griffon", "AMX-10P"], "reponse": "VBCI", "info": "Véhicule Blindé de Combat d'Infanterie, conçu par Nexter et Renault Trucks Defense."},
-        {"q": "Blindé 6x6 du programme Scorpion, il remplace le VAB dans les régiments.", "image": "", "choix": ["Griffon", "Jaguar", "Serval", "VBCI"], "reponse": "Griffon", "info": "Le Griffon est le Véhicule Blindé Multi-Rôles (VBMR) lourd du programme Scorpion."},
-        {"q": "Véhicule 4x4 à la silhouette anguleuse, en service depuis la fin des années 1970 et progressivement remplacé par le Griffon.", "image": "", "choix": ["VAB", "VBL", "AMX-10P", "Serval"], "reponse": "VAB", "info": "Le Véhicule de l'Avant Blindé a été le transport de troupes emblématique de l'armée de Terre pendant 40 ans."},
-        {"q": "Petit blindé 4x4 du programme Scorpion, version légère du VBMR.", "image": "", "choix": ["Serval", "Griffon", "VBL", "Jaguar"], "reponse": "Serval", "info": "Le Serval est le VBMR léger, plus compact et plus mobile que le Griffon."},
-        {"q": "Véhicule de combat d'infanterie chenillé, prédécesseur du VBCI, armé d'un canon de 20 mm.", "image": "", "choix": ["AMX-10P", "AMX-30", "VAB", "AMX-10RC"], "reponse": "AMX-10P", "info": "L'AMX-10P a servi de VCI chenillé à l'armée de Terre jusqu'à l'arrivée du VBCI."}
-      ]
+     "vehicule": "VBCI",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "VBCI",
+      "VAB",
+      "Griffon",
+      "AMX-10P"
+     ],
+     "reponse": "VBCI",
+     "info": "Indices visuels : 8 roues, caisse haute à flancs plats, petite tourelle avec canon de 25 mm. Véhicule Blindé de Combat d'Infanterie, conçu par Nexter et Renault Trucks Defense."
     },
     {
-      "id": "cav-fr-facile",
-      "titre": "Les blindés de la cavalerie française",
-      "categorie": "cavalerie", "origine": "france", "niveau": "facile",
-      "questions": [
-        {"q": "Char de combat principal français, canon de 120 mm, chargeur automatique, équipage de 3.", "image": "", "choix": ["Leclerc", "AMX-30", "AMX-10RC", "Jaguar"], "reponse": "Leclerc", "info": "Grâce à son chargeur automatique, le Leclerc n'a pas besoin de chargeur humain."},
-        {"q": "Engin blindé à roues 6x6 armé d'un canon de 105 mm, souvent appelé « char à roues ».", "image": "", "choix": ["AMX-10RC", "VBCI", "Griffon", "ERC-90 Sagaie"], "reponse": "AMX-10RC", "info": "L'AMX-10RC est progressivement remplacé par le Jaguar."},
-        {"q": "Blindé de reconnaissance 6x6 du programme Scorpion, canon de 40 mm à munitions télescopées et missiles MMP.", "image": "", "choix": ["Jaguar", "Griffon", "Serval", "AMX-10RC"], "reponse": "Jaguar", "info": "Le Jaguar est l'EBRC : Engin Blindé de Reconnaissance et de Combat."},
-        {"q": "Petit véhicule blindé 4x4 de Panhard, très utilisé pour la reconnaissance et la liaison.", "image": "", "choix": ["VBL", "VAB", "Serval", "VBCI"], "reponse": "VBL", "info": "VBL : Véhicule Blindé Léger."},
-        {"q": "Char français des années 1960, prédécesseur du Leclerc, armé d'un canon de 105 mm.", "image": "", "choix": ["AMX-30", "AMX-13", "Leclerc", "AMX-10RC"], "reponse": "AMX-30", "info": "L'AMX-30 a été remplacé par le Leclerc à partir des années 1990."}
-      ]
+     "vehicule": "Griffon",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Griffon",
+      "Jaguar",
+      "Serval",
+      "VBCI"
+     ],
+     "reponse": "Griffon",
+     "info": "Indices visuels : 6 roues, caisse haute et massive, tourelleau téléopéré sur le toit. Le Griffon est le Véhicule Blindé Multi-Rôles (VBMR) lourd du programme Scorpion."
     },
     {
-      "id": "cav-fr-difficile",
-      "titre": "Cavalerie française : les détails",
-      "categorie": "cavalerie", "origine": "france", "niveau": "difficile",
-      "questions": [
-        {"q": "Blindé 6x6 Panhard armé d'un canon de 90 mm, il a longtemps équipé la cavalerie légère.", "image": "", "choix": ["ERC-90 Sagaie", "AMX-10RC", "VBL", "Jaguar"], "reponse": "ERC-90 Sagaie", "info": "L'ERC-90 Sagaie a été remplacé par le Jaguar."},
-        {"q": "Parmi ces chars, lequel possède un chargeur automatique qui réduit l'équipage à 3 ?", "image": "", "choix": ["Leclerc", "Leopard 2", "M1 Abrams", "Challenger 2"], "reponse": "Leclerc", "info": "Les trois autres chars utilisent un chargeur humain et ont 4 membres d'équipage."},
-        {"q": "Le moteur du Leclerc utilise un système de suralimentation particulier. Lequel ?", "image": "", "choix": ["Hyperbar", "Turbine à gaz", "Biturbo séquentiel", "Compresseur volumétrique"], "reponse": "Hyperbar", "info": "Le moteur V8X de la SACM utilise le système Hyperbar, qui associe turbocompresseur et chambre de combustion."},
-        {"q": "Quel véhicule remplace à la fois l'AMX-10RC et l'ERC-90 Sagaie ?", "image": "", "choix": ["Jaguar", "Griffon", "Serval", "Leclerc XLR"], "reponse": "Jaguar", "info": "Le Jaguar (EBRC) reprend les missions de reconnaissance et de combat des deux engins."},
-        {"q": "Quelle société développe le canon de 40 mm à munitions télescopées du Jaguar ?", "image": "", "choix": ["CTA International", "Rheinmetall", "MBDA", "Thales"], "reponse": "CTA International", "info": "CTA International est une coentreprise de Nexter (KNDS France) et BAE Systems."}
-      ]
+     "vehicule": "VAB",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "VAB",
+      "VBL",
+      "AMX-10P",
+      "Serval"
+     ],
+     "reponse": "VAB",
+     "info": "Indices visuels : Caisse en forme de boîte aux angles marqués, nez en pointe, vitres frontales. Le Véhicule de l'Avant Blindé a été le transport de troupes emblématique de l'armée de Terre pendant 40 ans."
     },
     {
-      "id": "art-fr-moyen",
-      "titre": "L'artillerie française",
-      "categorie": "artillerie", "origine": "france", "niveau": "moyen",
-      "questions": [
-        {"q": "Canon de 155 mm monté sur camion, capable de tirer plusieurs obus puis de quitter sa position en quelques minutes.", "image": "", "choix": ["CAESAR", "AUF1", "LRU", "MO 120 RT"], "reponse": "CAESAR", "info": "CAmion Équipé d'un Système d'ARtillerie, fabriqué par KNDS France (ex-Nexter)."},
-        {"q": "Lance-roquettes multiple chenillé de l'armée de Terre, tirant des roquettes guidées à environ 70 km.", "image": "", "choix": ["LRU", "CAESAR", "Mistral", "AUF1"], "reponse": "LRU", "info": "Le Lance-Roquettes Unitaire est basé sur le M270 américain."},
-        {"q": "Missile sol-air très courte portée, portable, souvent tiré depuis un poste de tir sur trépied.", "image": "", "choix": ["Mistral", "MMP", "Crotale", "Aster"], "reponse": "Mistral", "info": "Le Mistral est fabriqué par MBDA et utilisé par l'artillerie sol-air."},
-        {"q": "Mortier lourd de 120 mm rayé et tracté, en service dans l'armée de Terre.", "image": "", "choix": ["MO 120 RT", "CAESAR", "AUF1", "LRU"], "reponse": "MO 120 RT", "info": "Le mortier de 120 mm rayé tracté peut tirer à plus de 8 km."},
-        {"q": "Automoteur chenillé de 155 mm sur châssis AMX-30, aujourd'hui retiré du service.", "image": "", "choix": ["AUF1", "CAESAR", "PzH 2000", "M109"], "reponse": "AUF1", "info": "L'AUF1 (ou GCT) a été remplacé par le CAESAR."}
-      ]
+     "vehicule": "Serval",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Serval",
+      "Griffon",
+      "VBL",
+      "Jaguar"
+     ],
+     "reponse": "Serval",
+     "info": "Indices visuels : 4 roues, plus compact que le Griffon, tourelleau téléopéré sur le toit. Le Serval est le VBMR léger, plus compact et plus mobile que le Griffon."
     },
     {
-      "id": "gen-fr-moyen",
-      "titre": "Les engins du génie français",
-      "categorie": "genie", "origine": "france", "niveau": "moyen",
-      "questions": [
-        {"q": "Blindé du génie sur châssis AMX-30, équipé d'une lame et d'un bras, il ouvre des passages et dégage les obstacles.", "image": "", "choix": ["EBG", "SPRAT", "PFM", "EFA"], "reponse": "EBG", "info": "EBG : Engin Blindé du Génie."},
-        {"q": "Camion poseur de pont capable de déployer rapidement une travée pour franchir une brèche.", "image": "", "choix": ["SPRAT", "EBG", "Buffalo", "PFM"], "reponse": "SPRAT", "info": "SPRAT : Système de Pose Rapide de Travées."},
-        {"q": "Grand véhicule 6x6 à fond en V, avec un bras articulé pour inspecter les engins explosifs, utilisé pour l'ouverture d'itinéraire en Afghanistan.", "image": "", "choix": ["Buffalo", "VAB", "EBG", "Griffon"], "reponse": "Buffalo", "info": "Le Buffalo est un véhicule américain résistant aux mines (MRAP)."},
-        {"q": "Pont flottant composé de modules motorisés qu'on assemble sur l'eau.", "image": "", "choix": ["PFM", "SPRAT", "EFA", "EBG"], "reponse": "PFM", "info": "PFM : Pont Flottant Motorisé."},
-        {"q": "Engin amphibie qui roule jusqu'à la rivière puis sert de bac ou de pont flottant.", "image": "", "choix": ["EFA", "PFM", "SPRAT", "Buffalo"], "reponse": "EFA", "info": "EFA : Engin de Franchissement de l'Avant."}
-      ]
+     "vehicule": "AMX-10P",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "AMX-10P",
+      "AMX-30",
+      "VAB",
+      "AMX-10RC"
+     ],
+     "reponse": "AMX-10P",
+     "info": "Indices visuels : Chenilles, caisse basse, petite tourelle avec canon de 20 mm. L'AMX-10P a servi de VCI chenillé à l'armée de Terre jusqu'à l'arrivée du VBCI."
     },
     {
-      "id": "aer-fr-facile",
-      "titre": "Les aéronefs français",
-      "categorie": "aeronef", "origine": "france", "niveau": "facile",
-      "questions": [
-        {"q": "Avion de combat bimoteur omnirôle de Dassault, aile delta avec plans canards.", "image": "", "choix": ["Rafale", "Mirage 2000", "Eurofighter", "Mirage F1"], "reponse": "Rafale", "info": "Le Rafale équipe l'armée de l'Air et de l'Espace et la Marine nationale."},
-        {"q": "Hélicoptère d'attaque franco-allemand, équipage de 2 en tandem.", "image": "", "choix": ["Tigre", "Caïman", "Gazelle", "Puma"], "reponse": "Tigre", "info": "Le Tigre est fabriqué par Airbus Helicopters."},
-        {"q": "Hélicoptère de manœuvre de l'ALAT, version française du NH90.", "image": "", "choix": ["Caïman", "Cougar", "Tigre", "Puma"], "reponse": "Caïman", "info": "Le Caïman transporte une vingtaine de soldats équipés."},
-        {"q": "Avion de transport militaire européen à quatre turbopropulseurs.", "image": "", "choix": ["A400M Atlas", "C-130 Hercules", "C-160 Transall", "CASA CN-235"], "reponse": "A400M Atlas", "info": "L'A400M remplace le Transall en France."},
-        {"q": "Avion de combat monomoteur de Dassault à aile delta, sans plans canards.", "image": "", "choix": ["Mirage 2000", "Rafale", "Super Étendard", "Alphajet"], "reponse": "Mirage 2000", "info": "Le Mirage 2000 est entré en service au début des années 1980."}
-      ]
+     "type": "ouinon",
+     "vehicule": "VAB",
+     "q": "Ce véhicule est-il un VAB ?",
+     "reponse": "Oui",
+     "info": "C'est le VAB. Indices visuels : Caisse en forme de boîte aux angles marqués, nez en pointe, vitres frontales."
     },
     {
-      "id": "dro-fr-moyen",
-      "titre": "Les drones en service en France",
-      "categorie": "drone", "origine": "france", "niveau": "moyen",
-      "questions": [
-        {"q": "Drone tactique de Safran en service dans l'armée de Terre, successeur du SDTI.", "image": "", "choix": ["Patroller", "Reaper", "Eurodrone", "Black Hornet"], "reponse": "Patroller", "info": "Le Patroller est un drone de reconnaissance à moyenne altitude."},
-        {"q": "Drone MALE américain armé, utilisé par l'armée de l'Air et de l'Espace au Sahel.", "image": "", "choix": ["MQ-9 Reaper", "RQ-4 Global Hawk", "Patroller", "Harfang"], "reponse": "MQ-9 Reaper", "info": "MALE : Moyenne Altitude Longue Endurance."},
-        {"q": "Micro-drone de quelques dizaines de grammes, en forme de mini hélicoptère, utilisé par les fantassins.", "image": "", "choix": ["Black Hornet", "Patroller", "SDTI", "Reaper"], "reponse": "Black Hornet", "info": "Le Black Hornet tient dans la main et sert à voir derrière un mur ou un bâtiment."},
-        {"q": "Drone MALE européen développé par l'Allemagne, la France, l'Italie et l'Espagne.", "image": "", "choix": ["Eurodrone", "Patroller", "Harfang", "Reaper"], "reponse": "Eurodrone", "info": "L'Eurodrone doit réduire la dépendance européenne aux drones américains."},
-        {"q": "Ancien drone tactique de l'armée de Terre, lancé par catapulte, remplacé par le Patroller.", "image": "", "choix": ["SDTI", "Harfang", "Black Hornet", "Eurodrone"], "reponse": "SDTI", "info": "Le SDTI (Système de Drone Tactique Intérimaire) était basé sur le Sperwer de Sagem."}
-      ]
+     "type": "ouinon",
+     "vehicule": "Griffon",
+     "q": "Ce véhicule est-il un Griffon ?",
+     "reponse": "Oui",
+     "info": "C'est le Griffon. Indices visuels : 6 roues, caisse haute et massive, tourelleau téléopéré sur le toit."
     },
     {
-      "id": "cav-ru-moyen",
-      "titre": "Les chars russes",
-      "categorie": "cavalerie", "origine": "russie", "niveau": "moyen",
-      "questions": [
-        {"q": "Char soviétique très produit, canon de 125 mm, chargeur automatique, équipage de 3, tourelle basse en dôme.", "image": "", "choix": ["T-72", "T-55", "T-14", "Leopard 2"], "reponse": "T-72", "info": "Le T-72 a été produit à des dizaines de milliers d'exemplaires et largement exporté."},
-        {"q": "Char russe dérivé du T-72, équipé à l'origine du système Shtora avec deux projecteurs de chaque côté du canon.", "image": "", "choix": ["T-90", "T-80", "T-64", "T-14"], "reponse": "T-90", "info": "Le Shtora brouille les missiles antichars guidés."},
-        {"q": "Char soviétique propulsé par une turbine à gaz.", "image": "", "choix": ["T-80", "T-72", "T-90", "T-62"], "reponse": "T-80", "info": "Comme l'Abrams américain, le T-80 utilise une turbine à gaz."},
-        {"q": "Char de nouvelle génération sur plate-forme Armata, avec tourelle inhabitée.", "image": "", "choix": ["T-14", "T-90M", "T-80BVM", "BMP-3"], "reponse": "T-14", "info": "Dans le T-14, l'équipage est placé dans une capsule blindée à l'avant de la caisse."},
-        {"q": "Char soviétique des années 1950, canon de 100 mm, très exporté.", "image": "", "choix": ["T-55", "T-72", "T-80", "PT-76"], "reponse": "T-55", "info": "La famille T-54/T-55 est l'une des plus produites de l'histoire."}
-      ]
-    },
-    {
-      "id": "inf-ru-facile",
-      "titre": "L'infanterie russe",
-      "categorie": "infanterie", "origine": "russie", "niveau": "facile",
-      "questions": [
-        {"q": "Véhicule de combat d'infanterie chenillé armé d'un canon de 30 mm.", "image": "", "choix": ["BMP-2", "BTR-82A", "T-72", "Tigr"], "reponse": "BMP-2", "info": "Le BMP-2 porte aussi un lance-missiles antichar sur sa tourelle."},
-        {"q": "Transport de troupes 8x8 armé d'un canon de 30 mm.", "image": "", "choix": ["BTR-82A", "BMP-2", "BRDM-2", "MT-LB"], "reponse": "BTR-82A", "info": "Le BTR-82A est une modernisation du BTR-80."},
-        {"q": "VCI chenillé armé à la fois d'un canon de 100 mm et d'un canon de 30 mm.", "image": "", "choix": ["BMP-3", "BMP-2", "BMP-1", "BTR-80"], "reponse": "BMP-3", "info": "Le canon de 100 mm du BMP-3 peut aussi tirer des missiles."},
-        {"q": "Véhicule de combat chenillé léger, conçu pour être parachuté avec les troupes aéroportées (VDV).", "image": "", "choix": ["BMD-4M", "BMP-3", "MT-LB", "BTR-82A"], "reponse": "BMD-4M", "info": "BMD : Boyevaya Mashina Desanta, véhicule de combat aéroporté."},
-        {"q": "Véhicule blindé 4x4 de la firme GAZ, utilisé par l'armée et la police russes.", "image": "", "choix": ["Tigr", "BRDM-2", "BTR-80", "MT-LB"], "reponse": "Tigr", "info": "Le GAZ Tigr est souvent comparé au Humvee américain."}
-      ]
-    },
-    {
-      "id": "art-ru-difficile",
-      "titre": "L'artillerie russe",
-      "categorie": "artillerie", "origine": "russie", "niveau": "difficile",
-      "questions": [
-        {"q": "Automoteur chenillé de 152 mm, principal obusier automoteur russe.", "image": "", "choix": ["2S19 Msta-S", "2S7 Pion", "2S1 Gvozdika", "TOS-1A"], "reponse": "2S19 Msta-S", "info": "Le 2S19 est construit sur une caisse dérivée du T-72/T-80."},
-        {"q": "Lance-roquettes multiple de 122 mm à 40 tubes sur camion Ural.", "image": "", "choix": ["BM-21 Grad", "BM-27 Uragan", "BM-30 Smerch", "TOS-1A"], "reponse": "BM-21 Grad", "info": "Le Grad est l'un des lance-roquettes les plus répandus au monde."},
-        {"q": "Lance-roquettes thermobariques sur châssis de char T-72.", "image": "", "choix": ["TOS-1A", "BM-21 Grad", "2S19 Msta-S", "Pantsir-S1"], "reponse": "TOS-1A", "info": "Le TOS-1A a une portée courte et doit s'approcher du front."},
-        {"q": "Système de missiles balistiques à courte portée, sur camion 8x8 portant deux missiles.", "image": "", "choix": ["Iskander-M", "S-400", "Tochka-U", "BM-30 Smerch"], "reponse": "Iskander-M", "info": "L'Iskander-M (9K720) tire des missiles balistiques et peut aussi tirer des missiles de croisière."},
-        {"q": "Automoteur de très gros calibre, 203 mm, avec un canon non protégé par une tourelle.", "image": "", "choix": ["2S7 Pion", "2S19 Msta-S", "2S3 Akatsiya", "2S1 Gvozdika"], "reponse": "2S7 Pion", "info": "Le 2S7 Pion est l'un des automoteurs les plus puissants en service."}
-      ]
-    },
-    {
-      "id": "aer-ru-moyen",
-      "titre": "Les aéronefs russes",
-      "categorie": "aeronef", "origine": "russie", "niveau": "moyen",
-      "questions": [
-        {"q": "Hélicoptère d'attaque à deux rotors coaxiaux contrarotatifs, équipage assis côte à côte.", "image": "", "choix": ["Ka-52", "Mi-28", "Mi-24", "Mi-8"], "reponse": "Ka-52", "info": "Le Ka-52 « Alligator » n'a pas de rotor de queue."},
-        {"q": "Hélicoptère d'assaut pouvant aussi transporter 8 soldats, surnommé « Hind » par l'OTAN.", "image": "", "choix": ["Mi-24", "Ka-52", "Mi-8", "Mi-28"], "reponse": "Mi-24", "info": "Le Mi-24 combine hélicoptère d'attaque et transport de troupes."},
-        {"q": "Chasseur-bombardier dont les deux pilotes sont assis côte à côte, surnommé « Fullback ».", "image": "", "choix": ["Su-34", "Su-35", "Su-57", "MiG-31"], "reponse": "Su-34", "info": "Son nez aplati lui vaut aussi le surnom de « caneton »."},
-        {"q": "Chasseur furtif russe de 5e génération.", "image": "", "choix": ["Su-57", "Su-35", "MiG-29", "Su-27"], "reponse": "Su-57", "info": "Le Su-57 est le premier avion furtif russe en service."},
-        {"q": "Hélicoptère de transport bimoteur, un des plus produits au monde.", "image": "", "choix": ["Mi-8", "Mi-26", "Ka-27", "Mi-24"], "reponse": "Mi-8", "info": "La famille Mi-8/Mi-17 est utilisée par des dizaines de pays."}
-      ]
-    },
-    {
-      "id": "dro-ru-moyen",
-      "titre": "Les drones russes",
-      "categorie": "drone", "origine": "russie", "niveau": "moyen",
-      "questions": [
-        {"q": "Drone de reconnaissance à aile fixe et moteur thermique, lancé par catapulte, très utilisé pour régler l'artillerie.", "image": "", "choix": ["Orlan-10", "Lancet", "Geran-2", "Forpost"], "reponse": "Orlan-10", "info": "L'Orlan-10 est l'un des drones tactiques russes les plus répandus."},
-        {"q": "Munition rôdeuse du constructeur ZALA, avec deux jeux d'ailes en X.", "image": "", "choix": ["Lancet", "Orlan-10", "Geran-2", "Orion"], "reponse": "Lancet", "info": "Le Lancet plonge sur sa cible après l'avoir repérée."},
-        {"q": "Désignation russe du drone kamikaze iranien Shahed-136, à aile delta.", "image": "", "choix": ["Geran-2", "Lancet", "Orlan-10", "Forpost"], "reponse": "Geran-2", "info": "Le Geran-2 est utilisé pour des frappes à longue distance."},
-        {"q": "Drone MALE russe fabriqué sous licence à partir du Searcher israélien.", "image": "", "choix": ["Forpost", "Orion", "Orlan-10", "Geran-2"], "reponse": "Forpost", "info": "Le Forpost a été produit par l'usine UZGA à Ekaterinbourg."},
-        {"q": "Drone MALE russe armé, aussi appelé Inokhodets.", "image": "", "choix": ["Orion", "Forpost", "Okhotnik", "Lancet"], "reponse": "Orion", "info": "L'Orion peut porter des bombes et missiles guidés légers."}
-      ]
-    },
-    {
-      "id": "cav-otan-facile",
-      "titre": "Les chars de l'OTAN",
-      "categorie": "cavalerie", "origine": "otan", "niveau": "facile",
-      "questions": [
-        {"q": "Char allemand de 120 mm, le plus répandu dans les armées européennes.", "image": "", "choix": ["Leopard 2", "Leclerc", "Challenger 2", "Ariete"], "reponse": "Leopard 2", "info": "Le Leopard 2 est fabriqué par KNDS Deutschland (ex-Krauss-Maffei Wegmann)."},
-        {"q": "Char américain propulsé par une turbine à gaz.", "image": "", "choix": ["M1 Abrams", "M60 Patton", "Leopard 2", "T-80"], "reponse": "M1 Abrams", "info": "La turbine AGT1500 de l'Abrams développe 1 500 ch."},
-        {"q": "Char britannique armé d'un canon rayé de 120 mm.", "image": "", "choix": ["Challenger 2", "Leopard 2", "M1 Abrams", "Chieftain"], "reponse": "Challenger 2", "info": "Le Challenger 2 est modernisé en Challenger 3, avec un canon lisse."},
-        {"q": "Char de combat principal italien.", "image": "", "choix": ["Ariete", "Centauro", "Leopard 1", "Dardo"], "reponse": "Ariete", "info": "L'Ariete est produit par le consortium Iveco-Oto Melara."},
-        {"q": "Char allemand des années 1960, prédécesseur du Leopard 2, armé d'un canon de 105 mm.", "image": "", "choix": ["Leopard 1", "M48 Patton", "AMX-30", "Leopard 2"], "reponse": "Leopard 1", "info": "Le Leopard 1 a équipé de nombreuses armées de l'OTAN."}
-      ]
-    },
-    {
-      "id": "art-otan-moyen",
-      "titre": "L'artillerie de l'OTAN",
-      "categorie": "artillerie", "origine": "otan", "niveau": "moyen",
-      "questions": [
-        {"q": "Lance-roquettes américain sur camion 6x6, portant un seul module de 6 roquettes guidées.", "image": "", "choix": ["M142 HIMARS", "M270 MLRS", "M109", "Archer"], "reponse": "M142 HIMARS", "info": "HIMARS : High Mobility Artillery Rocket System."},
-        {"q": "Lance-roquettes américain chenillé, portant deux modules de 6 roquettes.", "image": "", "choix": ["M270 MLRS", "M142 HIMARS", "PzH 2000", "M109"], "reponse": "M270 MLRS", "info": "Le LRU français est une version du M270."},
-        {"q": "Automoteur chenillé allemand de 155 mm, avec un long tube de 52 calibres.", "image": "", "choix": ["PzH 2000", "M109", "AS-90", "CAESAR"], "reponse": "PzH 2000", "info": "Le PzH 2000 peut tirer plusieurs obus qui arrivent en même temps sur la cible."},
-        {"q": "Automoteur chenillé américain de 155 mm, le plus répandu dans l'OTAN.", "image": "", "choix": ["M109", "PzH 2000", "M270 MLRS", "AS-90"], "reponse": "M109", "info": "Le M109 est en service depuis les années 1960 et a été modernisé plusieurs fois (version Paladin)."},
-        {"q": "Canon suédois de 155 mm, monté sur un camion articulé Volvo, servi depuis la cabine.", "image": "", "choix": ["Archer", "CAESAR", "Zuzana", "Dana"], "reponse": "Archer", "info": "Le système Archer est entièrement automatisé : l'équipage ne sort pas de la cabine."}
-      ]
-    },
-    {
-      "id": "dro-otan-facile",
-      "titre": "Les drones de l'OTAN",
-      "categorie": "drone", "origine": "otan", "niveau": "facile",
-      "questions": [
-        {"q": "Drone armé turc, devenu célèbre en Ukraine en 2022.", "image": "", "choix": ["Bayraktar TB2", "MQ-9 Reaper", "Heron", "Wing Loong"], "reponse": "Bayraktar TB2", "info": "Le TB2 est fabriqué par l'entreprise turque Baykar."},
-        {"q": "Drone américain de surveillance à très haute altitude et très longue endurance.", "image": "", "choix": ["RQ-4 Global Hawk", "RQ-11 Raven", "ScanEagle", "Switchblade"], "reponse": "RQ-4 Global Hawk", "info": "Le Global Hawk vole vers 18 000 m d'altitude."},
-        {"q": "Munition rôdeuse américaine portable, lancée depuis un tube.", "image": "", "choix": ["Switchblade", "Lancet", "RQ-11 Raven", "Black Hornet"], "reponse": "Switchblade", "info": "Ses ailes se déplient à la sortie du tube."},
-        {"q": "Petit drone lancé par catapulte et récupéré en vol par un câble vertical.", "image": "", "choix": ["ScanEagle", "Global Hawk", "Reaper", "Bayraktar TB2"], "reponse": "ScanEagle", "info": "Le ScanEagle est récupéré par le système Skyhook."},
-        {"q": "Mini-drone américain lancé à la main par un soldat.", "image": "", "choix": ["RQ-11 Raven", "MQ-9 Reaper", "RQ-4 Global Hawk", "ScanEagle"], "reponse": "RQ-11 Raven", "info": "Le Raven pèse environ 2 kg."}
-      ]
-    },
-    {
-      "id": "log-otan-difficile",
-      "titre": "La logistique de l'OTAN",
-      "categorie": "logistique", "origine": "otan", "niveau": "difficile",
-      "questions": [
-        {"q": "Véhicule tactique léger blindé d'Oshkosh, qui remplace une partie des Humvee américains.", "image": "", "choix": ["JLTV", "HEMTT", "MRAP MaxxPro", "Unimog"], "reponse": "JLTV", "info": "JLTV : Joint Light Tactical Vehicle."},
-        {"q": "Camion lourd 8x8 d'Oshkosh, utilisé pour transporter carburant, munitions et matériel.", "image": "", "choix": ["HEMTT", "JLTV", "M1070 HET", "HMMWV"], "reponse": "HEMTT", "info": "HEMTT : Heavy Expanded Mobility Tactical Truck."},
-        {"q": "Tracteur américain conçu pour transporter un char de combat sur semi-remorque.", "image": "", "choix": ["M1070 HET", "HEMTT", "JLTV", "Unimog"], "reponse": "M1070 HET", "info": "HET : Heavy Equipment Transporter."},
-        {"q": "Véhicule tout-terrain de Mercedes-Benz, très répandu dans les armées européennes.", "image": "", "choix": ["Unimog", "MAN HX", "HEMTT", "JLTV"], "reponse": "Unimog", "info": "L'Unimog est réputé pour son franchissement exceptionnel."},
-        {"q": "Véhicule 4x4 polyvalent américain apparu dans les années 1980, surnommé Humvee.", "image": "", "choix": ["HMMWV", "JLTV", "Jeep Willys", "M35"], "reponse": "HMMWV", "info": "HMMWV : High Mobility Multipurpose Wheeled Vehicle."}
-      ]
-    },
-    {
-      "id": "cav-cn-difficile",
-      "titre": "Les blindés lourds chinois",
-      "categorie": "cavalerie", "origine": "chine", "niveau": "difficile",
-      "questions": [
-        {"q": "Char de combat principal le plus moderne et le plus lourd de l'armée chinoise, canon de 125 mm.", "image": "", "choix": ["ZTZ-99", "ZTZ-96", "ZTQ-15", "VT-4"], "reponse": "ZTZ-99", "info": "Aussi appelé Type 99."},
-        {"q": "Char léger chinois conçu pour les hauts plateaux comme le Tibet, armé d'un canon de 105 mm.", "image": "", "choix": ["ZTQ-15", "ZTZ-99", "ZTL-11", "ZBD-04"], "reponse": "ZTQ-15", "info": "Aussi appelé Type 15."},
-        {"q": "Canon d'assaut chinois 8x8, armé d'un canon de 105 mm.", "image": "", "choix": ["ZTL-11", "ZBL-08", "ZTQ-15", "ZTZ-96"], "reponse": "ZTL-11", "info": "Le ZTL-11 sert d'appui feu aux brigades sur roues."},
-        {"q": "Char chinois plus ancien et plus simple que le ZTZ-99, mais produit en grand nombre.", "image": "", "choix": ["ZTZ-96", "ZTZ-99", "VT-4", "ZTQ-15"], "reponse": "ZTZ-96", "info": "Le Type 96 forme une grande partie du parc de chars chinois."},
-        {"q": "Char chinois d'exportation, vendu notamment à la Thaïlande et au Pakistan.", "image": "", "choix": ["VT-4", "ZTZ-99", "ZTQ-15", "T-90"], "reponse": "VT-4", "info": "Le VT-4 est aussi connu sous le nom MBT-3000."}
-      ]
-    },
-    {
-      "id": "inf-cn-moyen",
-      "titre": "L'infanterie chinoise",
-      "categorie": "infanterie", "origine": "chine", "niveau": "moyen",
-      "questions": [
-        {"q": "VCI chenillé chinois armé d'un canon de 100 mm et d'un canon de 30 mm.", "image": "", "choix": ["ZBD-04", "ZBL-08", "ZBD-05", "BMP-3"], "reponse": "ZBD-04", "info": "Le ZBD-04 s'inspire de la tourelle du BMP-3 russe."},
-        {"q": "VCI chinois 8x8 armé d'un canon de 30 mm.", "image": "", "choix": ["ZBL-08", "ZBD-04", "ZTL-11", "BTR-82A"], "reponse": "ZBL-08", "info": "Le ZBL-08 (Type 08) équipe les brigades mécanisées sur roues."},
-        {"q": "Véhicule amphibie de l'infanterie de marine chinoise, très rapide sur l'eau.", "image": "", "choix": ["ZBD-05", "ZBD-04", "ZBD-03", "ZBL-08"], "reponse": "ZBD-05", "info": "Le ZBD-05 se soulève sur l'eau comme un hors-bord."},
-        {"q": "Véhicule tactique 4x4 chinois, proche du Humvee.", "image": "", "choix": ["Dongfeng Mengshi", "Tigr", "HMMWV", "ZBL-08"], "reponse": "Dongfeng Mengshi", "info": "Mengshi signifie « guerrier féroce »."},
-        {"q": "Véhicule de combat chenillé des troupes aéroportées chinoises.", "image": "", "choix": ["ZBD-03", "ZBD-05", "BMD-4M", "ZBD-04"], "reponse": "ZBD-03", "info": "Le ZBD-03 peut être largué par parachute."}
-      ]
-    },
-    {
-      "id": "aer-cn-facile",
-      "titre": "Les aéronefs chinois",
-      "categorie": "aeronef", "origine": "chine", "niveau": "facile",
-      "questions": [
-        {"q": "Chasseur furtif bimoteur chinois, avec des plans canards.", "image": "", "choix": ["J-20", "J-10", "Su-57", "F-35"], "reponse": "J-20", "info": "Le J-20 est surnommé « Weilong »."},
-        {"q": "Hélicoptère d'attaque chinois, équipage de 2 en tandem.", "image": "", "choix": ["Z-10", "Z-20", "Mi-24", "Ka-52"], "reponse": "Z-10", "info": "Le Z-10 est produit par Changhe."},
-        {"q": "Avion de transport stratégique chinois à quatre réacteurs.", "image": "", "choix": ["Y-20", "A400M Atlas", "Il-76", "C-17"], "reponse": "Y-20", "info": "Le Y-20 est surnommé « Kunpeng »."},
-        {"q": "Chasseur monomoteur chinois à aile delta et plans canards.", "image": "", "choix": ["J-10", "J-20", "Rafale", "JF-17"], "reponse": "J-10", "info": "Le J-10 est entré en service au milieu des années 2000."},
-        {"q": "Hélicoptère de manœuvre chinois de 10 tonnes, très proche du Black Hawk américain.", "image": "", "choix": ["Z-20", "Z-10", "Mi-8", "Z-8"], "reponse": "Z-20", "info": "Le Z-20 existe aussi en version navale."}
-      ]
+     "type": "ouinon",
+     "vehicule": "AMX-10P",
+     "q": "Ce véhicule se déplace-t-il sur roues ?",
+     "reponse": "Non",
+     "info": "AMX-10P : se déplace sur chenilles. Chenilles, caisse basse, petite tourelle avec canon de 20 mm."
     }
-  ]
+   ]
+  },
+  {
+   "id": "cav-fr-facile",
+   "titre": "Les blindés de la cavalerie française",
+   "categorie": "cavalerie",
+   "origine": "france",
+   "niveau": "facile",
+   "questions": [
+    {
+     "vehicule": "Leclerc",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Leclerc",
+      "AMX-30",
+      "AMX-10RC",
+      "Jaguar"
+     ],
+     "reponse": "Leclerc",
+     "info": "Indices visuels : Chenilles, tourelle anguleuse et compacte, long canon de 120 mm. Grâce à son chargeur automatique, le Leclerc n'a pas besoin de chargeur humain."
+    },
+    {
+     "vehicule": "AMX-10RC",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "AMX-10RC",
+      "VBCI",
+      "Griffon",
+      "ERC-90 Sagaie"
+     ],
+     "reponse": "AMX-10RC",
+     "info": "Indices visuels : 6 roues, caisse basse, tourelle avec canon de 105 mm. L'AMX-10RC est progressivement remplacé par le Jaguar."
+    },
+    {
+     "vehicule": "Jaguar",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Jaguar",
+      "Griffon",
+      "Serval",
+      "AMX-10RC"
+     ],
+     "reponse": "Jaguar",
+     "info": "Indices visuels : 6 roues, caisse très anguleuse, lanceur de missiles sur le côté de la tourelle. Le Jaguar est l'EBRC : Engin Blindé de Reconnaissance et de Combat."
+    },
+    {
+     "vehicule": "VBL",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "VBL",
+      "VAB",
+      "Serval",
+      "VBCI"
+     ],
+     "reponse": "VBL",
+     "info": "Indices visuels : Très petit 4x4 blindé, caisse basse, arme sur le toit. VBL : Véhicule Blindé Léger."
+    },
+    {
+     "vehicule": "AMX-30",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "AMX-30",
+      "AMX-13",
+      "Leclerc",
+      "AMX-10RC"
+     ],
+     "reponse": "AMX-30",
+     "info": "Indices visuels : Chenilles, tourelle arrondie, canon de 105 mm, 5 galets. L'AMX-30 a été remplacé par le Leclerc à partir des années 1990."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Jaguar",
+     "q": "Ce véhicule est-il un Griffon ?",
+     "reponse": "Non",
+     "info": "C'est le Jaguar. Indices visuels : 6 roues, caisse très anguleuse, lanceur de missiles sur le côté de la tourelle."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Leclerc",
+     "q": "Ce véhicule est-il un Leclerc ?",
+     "reponse": "Oui",
+     "info": "C'est le Leclerc. Indices visuels : Chenilles, tourelle anguleuse et compacte, long canon de 120 mm."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "VBL",
+     "q": "Ce véhicule se déplace-t-il sur chenilles ?",
+     "reponse": "Non",
+     "info": "VBL : se déplace sur roues. Très petit 4x4 blindé, caisse basse, arme sur le toit."
+    }
+   ]
+  },
+  {
+   "id": "cav-fr-difficile",
+   "categorie": "cavalerie",
+   "origine": "france",
+   "niveau": "difficile",
+   "titre": "Cavalerie française : armement",
+   "questions": [
+    {
+     "vehicule": "ERC-90 Sagaie",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 90 mm",
+      "Canon de 105 mm",
+      "Canon de 40 mm à munitions télescopées et missiles MMP",
+      "Canon de 125 mm"
+     ],
+     "reponse": "Canon de 90 mm",
+     "info": "C'est le ERC-90 Sagaie."
+    },
+    {
+     "vehicule": "AMX-10RC",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 105 mm",
+      "Canon de 25 mm",
+      "Mitrailleuse de 7,62 ou 12,7 mm",
+      "Canon de 90 mm"
+     ],
+     "reponse": "Canon de 105 mm",
+     "info": "C'est le AMX-10RC."
+    },
+    {
+     "vehicule": "Jaguar",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 40 mm à munitions télescopées et missiles MMP",
+      "Canon de 25 mm",
+      "Canon de 90 mm",
+      "Canon de 105 mm"
+     ],
+     "reponse": "Canon de 40 mm à munitions télescopées et missiles MMP",
+     "info": "C'est le Jaguar."
+    },
+    {
+     "vehicule": "Leclerc",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 120 mm à chargement automatique",
+      "Canon de 125 mm",
+      "Canon de 25 mm",
+      "Canon de 90 mm"
+     ],
+     "reponse": "Canon de 120 mm à chargement automatique",
+     "info": "C'est le Leclerc."
+    },
+    {
+     "vehicule": "VBL",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Mitrailleuse de 7,62 ou 12,7 mm",
+      "Canon de 25 mm",
+      "Canon de 125 mm",
+      "Canon de 120 mm à chargement automatique"
+     ],
+     "reponse": "Mitrailleuse de 7,62 ou 12,7 mm",
+     "info": "C'est le VBL."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Jaguar",
+     "q": "Ce véhicule peut-il tirer des missiles antichars ?",
+     "reponse": "Oui",
+     "info": "Le Jaguar emporte deux missiles MMP sur sa tourelle."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "AMX-30",
+     "q": "Ce char est-il armé d'un canon de 120 mm ?",
+     "reponse": "Non",
+     "info": "L'AMX-30 est armé d'un canon de 105 mm."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Leclerc",
+     "q": "L'équipage de ce char compte-t-il 4 personnes ?",
+     "reponse": "Non",
+     "info": "Grâce au chargeur automatique, l'équipage du Leclerc est de 3."
+    }
+   ]
+  },
+  {
+   "id": "art-fr-moyen",
+   "titre": "L'artillerie française",
+   "categorie": "artillerie",
+   "origine": "france",
+   "niveau": "moyen",
+   "questions": [
+    {
+     "vehicule": "CAESAR",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "CAESAR",
+      "AUF1",
+      "LRU",
+      "MO 120 RT"
+     ],
+     "reponse": "CAESAR",
+     "info": "Indices visuels : Camion 6x6 portant un long tube de 155 mm à l'arrière. CAmion Équipé d'un Système d'ARtillerie, fabriqué par KNDS France (ex-Nexter)."
+    },
+    {
+     "vehicule": "LRU",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "LRU",
+      "CAESAR",
+      "Mistral",
+      "AUF1"
+     ],
+     "reponse": "LRU",
+     "info": "Indices visuels : Chenilles, cabine à l'avant et gros caisson lance-roquettes à l'arrière (photo : M270 américain, dont dérive le LRU). Le Lance-Roquettes Unitaire est basé sur le M270 américain."
+    },
+    {
+     "vehicule": "Mistral",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Mistral",
+      "MMP",
+      "Crotale",
+      "Aster"
+     ],
+     "reponse": "Mistral",
+     "info": "Indices visuels : Missile sol-air léger servi par un tireur depuis un poste de tir. Le Mistral est fabriqué par MBDA et utilisé par l'artillerie sol-air."
+    },
+    {
+     "vehicule": "MO 120 RT",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "MO 120 RT",
+      "CAESAR",
+      "AUF1",
+      "LRU"
+     ],
+     "reponse": "MO 120 RT",
+     "info": "Indices visuels : Mortier tracté sur deux roues, long tube. Le mortier de 120 mm rayé tracté peut tirer à plus de 8 km."
+    },
+    {
+     "vehicule": "AUF1",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "AUF1",
+      "CAESAR",
+      "PzH 2000",
+      "M109"
+     ],
+     "reponse": "AUF1",
+     "info": "Indices visuels : Chenilles, grosse tourelle carrée avec canon de 155 mm, châssis d'AMX-30. L'AUF1 (ou GCT) a été remplacé par le CAESAR."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "CAESAR",
+     "q": "Ce véhicule est-il un CAESAR ?",
+     "reponse": "Oui",
+     "info": "C'est le CAESAR. Indices visuels : Camion 6x6 portant un long tube de 155 mm à l'arrière."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "LRU",
+     "q": "Ce véhicule est-il un Mistral ?",
+     "reponse": "Non",
+     "info": "C'est le LRU. Indices visuels : Chenilles, cabine à l'avant et gros caisson lance-roquettes à l'arrière (photo : M270 américain, dont dérive le LRU)."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "LRU",
+     "q": "Ce véhicule se déplace-t-il sur roues ?",
+     "reponse": "Non",
+     "info": "LRU : se déplace sur chenilles. Chenilles, cabine à l'avant et gros caisson lance-roquettes à l'arrière (photo : M270 américain, dont dérive le LRU)."
+    }
+   ]
+  },
+  {
+   "id": "gen-fr-moyen",
+   "titre": "Les engins du génie français",
+   "categorie": "genie",
+   "origine": "france",
+   "niveau": "moyen",
+   "questions": [
+    {
+     "vehicule": "EBG",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "EBG",
+      "SPRAT",
+      "PFM",
+      "EFA"
+     ],
+     "reponse": "EBG",
+     "info": "Indices visuels : Chenilles, lame et bras articulé, châssis d'AMX-30. EBG : Engin Blindé du Génie."
+    },
+    {
+     "vehicule": "Buffalo",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Buffalo",
+      "VAB",
+      "EBG",
+      "Griffon"
+     ],
+     "reponse": "Buffalo",
+     "info": "Indices visuels : Très grand 6x6 à caisse haute, bras articulé à l'avant. Le Buffalo est un véhicule américain résistant aux mines (MRAP)."
+    },
+    {
+     "vehicule": "PFM",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "PFM",
+      "SPRAT",
+      "EFA",
+      "EBG"
+     ],
+     "reponse": "PFM",
+     "info": "Indices visuels : Modules de pont flottants assemblés sur l'eau. PFM : Pont Flottant Motorisé."
+    },
+    {
+     "vehicule": "EFA",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "EFA",
+      "PFM",
+      "SPRAT",
+      "Buffalo"
+     ],
+     "reponse": "EFA",
+     "info": "Indices visuels : Engin amphibie à roues, avec flotteurs qui se déploient sur l'eau. EFA : Engin de Franchissement de l'Avant."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "EFA",
+     "q": "Ce véhicule est-il un Buffalo ?",
+     "reponse": "Non",
+     "info": "C'est le EFA. Indices visuels : Engin amphibie à roues, avec flotteurs qui se déploient sur l'eau."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "EBG",
+     "q": "Ce véhicule est-il un SPRAT ?",
+     "reponse": "Non",
+     "info": "C'est le EBG. Indices visuels : Chenilles, lame et bras articulé, châssis d'AMX-30."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "EBG",
+     "q": "Ce véhicule se déplace-t-il sur roues ?",
+     "reponse": "Non",
+     "info": "EBG : se déplace sur chenilles. Chenilles, lame et bras articulé, châssis d'AMX-30."
+    }
+   ]
+  },
+  {
+   "id": "aer-fr-facile",
+   "titre": "Les aéronefs français",
+   "categorie": "aeronef",
+   "origine": "france",
+   "niveau": "facile",
+   "questions": [
+    {
+     "vehicule": "Rafale",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Rafale",
+      "Mirage 2000",
+      "Eurofighter",
+      "Mirage F1"
+     ],
+     "reponse": "Rafale",
+     "info": "Indices visuels : Bimoteur, aile delta, plans canards près du cockpit. Le Rafale équipe l'armée de l'Air et de l'Espace et la Marine nationale."
+    },
+    {
+     "vehicule": "Tigre",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Tigre",
+      "Caïman",
+      "Gazelle",
+      "Puma"
+     ],
+     "reponse": "Tigre",
+     "info": "Indices visuels : Hélicoptère fin, deux places en tandem, ailettes porte-armes. Le Tigre est fabriqué par Airbus Helicopters."
+    },
+    {
+     "vehicule": "Caïman",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Caïman",
+      "Cougar",
+      "Tigre",
+      "Puma"
+     ],
+     "reponse": "Caïman",
+     "info": "Indices visuels : Hélicoptère à cabine large et porte latérale coulissante. Le Caïman transporte une vingtaine de soldats équipés."
+    },
+    {
+     "vehicule": "A400M Atlas",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "A400M Atlas",
+      "C-130 Hercules",
+      "C-160 Transall",
+      "CASA CN-235"
+     ],
+     "reponse": "A400M Atlas",
+     "info": "Indices visuels : Gros avion à aile haute, 4 hélices à pales recourbées. L'A400M remplace le Transall en France."
+    },
+    {
+     "vehicule": "Mirage 2000",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Mirage 2000",
+      "Rafale",
+      "Super Étendard",
+      "Alphajet"
+     ],
+     "reponse": "Mirage 2000",
+     "info": "Indices visuels : Monomoteur à aile delta, sans plans canards. Le Mirage 2000 est entré en service au début des années 1980."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Caïman",
+     "q": "Ce véhicule est-il un Cougar ?",
+     "reponse": "Non",
+     "info": "C'est le Caïman. Indices visuels : Hélicoptère à cabine large et porte latérale coulissante."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Rafale",
+     "q": "Ce véhicule est-il un Mirage F1 ?",
+     "reponse": "Non",
+     "info": "C'est le Rafale. Indices visuels : Bimoteur, aile delta, plans canards près du cockpit."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Tigre",
+     "q": "Cet appareil est-il un hélicoptère ?",
+     "reponse": "Oui",
+     "info": "C'est le Tigre. Hélicoptère fin, deux places en tandem, ailettes porte-armes."
+    }
+   ]
+  },
+  {
+   "id": "dro-fr-moyen",
+   "titre": "Les drones en service en France",
+   "categorie": "drone",
+   "origine": "france",
+   "niveau": "moyen",
+   "questions": [
+    {
+     "vehicule": "Patroller",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Patroller",
+      "Reaper",
+      "Eurodrone",
+      "Black Hornet"
+     ],
+     "reponse": "Patroller",
+     "info": "Indices visuels : Silhouette de motoplaneur avec une longue aile droite. Le Patroller est un drone de reconnaissance à moyenne altitude."
+    },
+    {
+     "vehicule": "MQ-9 Reaper",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "MQ-9 Reaper",
+      "RQ-4 Global Hawk",
+      "Patroller",
+      "Harfang"
+     ],
+     "reponse": "MQ-9 Reaper",
+     "info": "Indices visuels : Longue aile droite, hélice à l'arrière, empennage en Y. MALE : Moyenne Altitude Longue Endurance."
+    },
+    {
+     "vehicule": "Black Hornet",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Black Hornet",
+      "Patroller",
+      "SDTI",
+      "Reaper"
+     ],
+     "reponse": "Black Hornet",
+     "info": "Indices visuels : Minuscule hélicoptère qui tient dans la main. Le Black Hornet tient dans la main et sert à voir derrière un mur ou un bâtiment."
+    },
+    {
+     "vehicule": "Eurodrone",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Eurodrone",
+      "Patroller",
+      "Harfang",
+      "Reaper"
+     ],
+     "reponse": "Eurodrone",
+     "info": "Indices visuels : Grand drone bimoteur à hélices arrière. L'Eurodrone doit réduire la dépendance européenne aux drones américains."
+    },
+    {
+     "vehicule": "SDTI",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "SDTI",
+      "Harfang",
+      "Black Hornet",
+      "Eurodrone"
+     ],
+     "reponse": "SDTI",
+     "info": "Indices visuels : Aile delta et hélice à l'arrière, lancé par catapulte. Le SDTI (Système de Drone Tactique Intérimaire) était basé sur le Sperwer de Sagem."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Eurodrone",
+     "q": "Ce véhicule est-il un Harfang ?",
+     "reponse": "Non",
+     "info": "C'est le Eurodrone. Indices visuels : Grand drone bimoteur à hélices arrière."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "SDTI",
+     "q": "Ce véhicule est-il un Black Hornet ?",
+     "reponse": "Non",
+     "info": "C'est le SDTI. Indices visuels : Aile delta et hélice à l'arrière, lancé par catapulte."
+    }
+   ]
+  },
+  {
+   "id": "cav-ru-moyen",
+   "titre": "Les chars russes",
+   "categorie": "cavalerie",
+   "origine": "russie",
+   "niveau": "moyen",
+   "questions": [
+    {
+     "vehicule": "T-72",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "T-72",
+      "T-55",
+      "T-14",
+      "Leopard 2"
+     ],
+     "reponse": "T-72",
+     "info": "Indices visuels : Chenilles, tourelle basse en dôme, 6 grands galets, canon de 125 mm. Le T-72 a été produit à des dizaines de milliers d'exemplaires et largement exporté."
+    },
+    {
+     "vehicule": "T-90",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "T-90",
+      "T-80",
+      "T-64",
+      "T-14"
+     ],
+     "reponse": "T-90",
+     "info": "Indices visuels : Proche du T-72 mais avec une tourelle plus anguleuse et des équipements sur les côtés du canon. Le Shtora brouille les missiles antichars guidés."
+    },
+    {
+     "vehicule": "T-80",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "T-80",
+      "T-72",
+      "T-90",
+      "T-62"
+     ],
+     "reponse": "T-80",
+     "info": "Indices visuels : Proche du T-72, mais avec des galets plus petits et des rouleaux porteurs. Comme l'Abrams américain, le T-80 utilise une turbine à gaz."
+    },
+    {
+     "vehicule": "T-14",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "T-14",
+      "T-90M",
+      "T-80BVM",
+      "BMP-3"
+     ],
+     "reponse": "T-14",
+     "info": "Indices visuels : Caisse très haute, 7 galets, tourelle anguleuse sans équipage. Dans le T-14, l'équipage est placé dans une capsule blindée à l'avant de la caisse."
+    },
+    {
+     "vehicule": "T-55",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "T-55",
+      "T-72",
+      "T-80",
+      "PT-76"
+     ],
+     "reponse": "T-55",
+     "info": "Indices visuels : Tourelle ronde en forme de poêle, 5 galets espacés. La famille T-54/T-55 est l'une des plus produites de l'histoire."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "T-80",
+     "q": "Ce véhicule est-il un T-80 ?",
+     "reponse": "Oui",
+     "info": "C'est le T-80. Indices visuels : Proche du T-72, mais avec des galets plus petits et des rouleaux porteurs."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "T-55",
+     "q": "Ce véhicule est-il un T-55 ?",
+     "reponse": "Oui",
+     "info": "C'est le T-55. Indices visuels : Tourelle ronde en forme de poêle, 5 galets espacés."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "T-90",
+     "q": "Ce véhicule se déplace-t-il sur roues ?",
+     "reponse": "Non",
+     "info": "T-90 : se déplace sur chenilles. Proche du T-72 mais avec une tourelle plus anguleuse et des équipements sur les côtés du canon."
+    }
+   ]
+  },
+  {
+   "id": "inf-ru-facile",
+   "titre": "L'infanterie russe",
+   "categorie": "infanterie",
+   "origine": "russie",
+   "niveau": "facile",
+   "questions": [
+    {
+     "vehicule": "BMP-2",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "BMP-2",
+      "BTR-82A",
+      "T-72",
+      "Tigr"
+     ],
+     "reponse": "BMP-2",
+     "info": "Indices visuels : Chenilles, nez en pointe, tourelle avec canon fin de 30 mm. Le BMP-2 porte aussi un lance-missiles antichar sur sa tourelle."
+    },
+    {
+     "vehicule": "BTR-82A",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "BTR-82A",
+      "BMP-2",
+      "BRDM-2",
+      "MT-LB"
+     ],
+     "reponse": "BTR-82A",
+     "info": "Indices visuels : 8 roues, coque en forme de bateau, petite tourelle. Le BTR-82A est une modernisation du BTR-80."
+    },
+    {
+     "vehicule": "BMP-3",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "BMP-3",
+      "BMP-2",
+      "BMP-1",
+      "BTR-80"
+     ],
+     "reponse": "BMP-3",
+     "info": "Indices visuels : Chenilles, tourelle avec un gros canon de 100 mm et un canon de 30 mm côte à côte. Le canon de 100 mm du BMP-3 peut aussi tirer des missiles."
+    },
+    {
+     "vehicule": "BMD-4M",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "BMD-4M",
+      "BMP-3",
+      "MT-LB",
+      "BTR-82A"
+     ],
+     "reponse": "BMD-4M",
+     "info": "Indices visuels : Petit véhicule chenillé bas, tourelle de type BMP-3. BMD : Boyevaya Mashina Desanta, véhicule de combat aéroporté."
+    },
+    {
+     "vehicule": "Tigr",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Tigr",
+      "BRDM-2",
+      "BTR-80",
+      "MT-LB"
+     ],
+     "reponse": "Tigr",
+     "info": "Indices visuels : 4x4 blindé au capot long et à cabine haute. Le GAZ Tigr est souvent comparé au Humvee américain."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Tigr",
+     "q": "Ce véhicule est-il un BTR-80 ?",
+     "reponse": "Non",
+     "info": "C'est le Tigr. Indices visuels : 4x4 blindé au capot long et à cabine haute."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "BMP-3",
+     "q": "Ce véhicule est-il un BMP-1 ?",
+     "reponse": "Non",
+     "info": "C'est le BMP-3. Indices visuels : Chenilles, tourelle avec un gros canon de 100 mm et un canon de 30 mm côte à côte."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Tigr",
+     "q": "Ce véhicule se déplace-t-il sur roues ?",
+     "reponse": "Oui",
+     "info": "Tigr : se déplace sur roues. 4x4 blindé au capot long et à cabine haute."
+    }
+   ]
+  },
+  {
+   "id": "art-ru-difficile",
+   "categorie": "artillerie",
+   "origine": "russie",
+   "niveau": "difficile",
+   "titre": "Artillerie russe : armement et portée",
+   "questions": [
+    {
+     "vehicule": "2S19 Msta-S",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Obusier de 152 mm",
+      "40 roquettes de 122 mm",
+      "Canon de 125 mm",
+      "Canon de 203 mm"
+     ],
+     "reponse": "Obusier de 152 mm",
+     "info": "C'est le 2S19 Msta-S."
+    },
+    {
+     "vehicule": "BM-21 Grad",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "40 roquettes de 122 mm",
+      "24 roquettes thermobariques de 220 mm",
+      "2 missiles balistiques d'environ 500 km de portée",
+      "12 roquettes de 300 mm"
+     ],
+     "reponse": "40 roquettes de 122 mm",
+     "info": "C'est le BM-21 Grad."
+    },
+    {
+     "vehicule": "TOS-1A",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "24 roquettes thermobariques de 220 mm",
+      "Canon de 203 mm",
+      "12 roquettes de 300 mm",
+      "Obusier de 152 mm"
+     ],
+     "reponse": "24 roquettes thermobariques de 220 mm",
+     "info": "C'est le TOS-1A."
+    },
+    {
+     "vehicule": "Iskander-M",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "2 missiles balistiques d'environ 500 km de portée",
+      "12 roquettes de 300 mm",
+      "Obusier de 152 mm",
+      "24 roquettes thermobariques de 220 mm"
+     ],
+     "reponse": "2 missiles balistiques d'environ 500 km de portée",
+     "info": "C'est le Iskander-M."
+    },
+    {
+     "vehicule": "2S7 Pion",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 203 mm",
+      "24 roquettes thermobariques de 220 mm",
+      "12 roquettes de 300 mm",
+      "2 missiles balistiques d'environ 500 km de portée"
+     ],
+     "reponse": "Canon de 203 mm",
+     "info": "C'est le 2S7 Pion."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "TOS-1A",
+     "q": "Ce système porte-t-il à plus de 50 km ?",
+     "reponse": "Non",
+     "info": "Le TOS-1A a une portée courte, de l'ordre de 6 à 10 km."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "BM-21 Grad",
+     "q": "Ce lance-roquettes peut-il tirer toutes ses roquettes en une salve d'environ 20 secondes ?",
+     "reponse": "Oui",
+     "info": "Le Grad tire ses 40 roquettes en une vingtaine de secondes."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "2S7 Pion",
+     "q": "Le canon de ce véhicule est-il protégé par une tourelle ?",
+     "reponse": "Non",
+     "info": "Le 2S7 Pion a un canon à découvert ; l'équipage le sert à l'extérieur."
+    }
+   ]
+  },
+  {
+   "id": "aer-ru-moyen",
+   "titre": "Les aéronefs russes",
+   "categorie": "aeronef",
+   "origine": "russie",
+   "niveau": "moyen",
+   "questions": [
+    {
+     "vehicule": "Ka-52",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Ka-52",
+      "Mi-28",
+      "Mi-24",
+      "Mi-8"
+     ],
+     "reponse": "Ka-52",
+     "info": "Indices visuels : Deux rotors superposés, pas de rotor de queue, pilotes côte à côte. Le Ka-52 « Alligator » n'a pas de rotor de queue."
+    },
+    {
+     "vehicule": "Mi-24",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Mi-24",
+      "Ka-52",
+      "Mi-8",
+      "Mi-28"
+     ],
+     "reponse": "Mi-24",
+     "info": "Indices visuels : Deux verrières en bulle l'une derrière l'autre, ailettes porte-armes. Le Mi-24 combine hélicoptère d'attaque et transport de troupes."
+    },
+    {
+     "vehicule": "Su-34",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Su-34",
+      "Su-35",
+      "Su-57",
+      "MiG-31"
+     ],
+     "reponse": "Su-34",
+     "info": "Indices visuels : Nez aplati en bec de canard, pilotes côte à côte, double dérive. Son nez aplati lui vaut aussi le surnom de « caneton »."
+    },
+    {
+     "vehicule": "Su-57",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Su-57",
+      "Su-35",
+      "MiG-29",
+      "Su-27"
+     ],
+     "reponse": "Su-57",
+     "info": "Indices visuels : Chasseur furtif, double dérive, entrées d'air sous le fuselage. Le Su-57 est le premier avion furtif russe en service."
+    },
+    {
+     "vehicule": "Mi-8",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Mi-8",
+      "Mi-26",
+      "Ka-27",
+      "Mi-24"
+     ],
+     "reponse": "Mi-8",
+     "info": "Indices visuels : Cabine large, deux turbines sur le toit, rotor à 5 pales. La famille Mi-8/Mi-17 est utilisée par des dizaines de pays."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Mi-8",
+     "q": "Ce véhicule est-il un Mi-8 ?",
+     "reponse": "Oui",
+     "info": "C'est le Mi-8. Indices visuels : Cabine large, deux turbines sur le toit, rotor à 5 pales."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Su-57",
+     "q": "Ce véhicule est-il un Su-57 ?",
+     "reponse": "Oui",
+     "info": "C'est le Su-57. Indices visuels : Chasseur furtif, double dérive, entrées d'air sous le fuselage."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Su-34",
+     "q": "Cet appareil est-il un hélicoptère ?",
+     "reponse": "Non",
+     "info": "C'est le Su-34. Nez aplati en bec de canard, pilotes côte à côte, double dérive."
+    }
+   ]
+  },
+  {
+   "id": "dro-ru-moyen",
+   "titre": "Les drones russes",
+   "categorie": "drone",
+   "origine": "russie",
+   "niveau": "moyen",
+   "questions": [
+    {
+     "vehicule": "Orlan-10",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Orlan-10",
+      "Lancet",
+      "Geran-2",
+      "Forpost"
+     ],
+     "reponse": "Orlan-10",
+     "info": "Indices visuels : Petit drone à aile haute et hélice à l'avant. L'Orlan-10 est l'un des drones tactiques russes les plus répandus."
+    },
+    {
+     "vehicule": "Lancet",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Lancet",
+      "Orlan-10",
+      "Geran-2",
+      "Orion"
+     ],
+     "reponse": "Lancet",
+     "info": "Indices visuels : Corps fin avec deux jeux d'ailes en X. Le Lancet plonge sur sa cible après l'avoir repérée."
+    },
+    {
+     "vehicule": "Geran-2",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Geran-2",
+      "Lancet",
+      "Orlan-10",
+      "Forpost"
+     ],
+     "reponse": "Geran-2",
+     "info": "Indices visuels : Aile delta, petites dérives en bout d'aile, hélice à l'arrière. Le Geran-2 est utilisé pour des frappes à longue distance."
+    },
+    {
+     "vehicule": "Forpost",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Forpost",
+      "Orion",
+      "Orlan-10",
+      "Geran-2"
+     ],
+     "reponse": "Forpost",
+     "info": "Indices visuels : Double poutre de queue et hélice à l'arrière (photo : Searcher israélien, son modèle d'origine). Le Forpost a été produit par l'usine UZGA à Ekaterinbourg."
+    },
+    {
+     "vehicule": "Orion",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Orion",
+      "Forpost",
+      "Okhotnik",
+      "Lancet"
+     ],
+     "reponse": "Orion",
+     "info": "Indices visuels : Grand drone à aile droite fine et longue. L'Orion peut porter des bombes et missiles guidés légers."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Forpost",
+     "q": "Ce véhicule est-il un Forpost ?",
+     "reponse": "Oui",
+     "info": "C'est le Forpost. Indices visuels : Double poutre de queue et hélice à l'arrière (photo : Searcher israélien, son modèle d'origine)."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Orlan-10",
+     "q": "Ce véhicule est-il un Forpost ?",
+     "reponse": "Non",
+     "info": "C'est le Orlan-10. Indices visuels : Petit drone à aile haute et hélice à l'avant."
+    }
+   ]
+  },
+  {
+   "id": "cav-otan-facile",
+   "titre": "Les chars de l'OTAN",
+   "categorie": "cavalerie",
+   "origine": "otan",
+   "niveau": "facile",
+   "questions": [
+    {
+     "vehicule": "Leopard 2",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Leopard 2",
+      "Leclerc",
+      "Challenger 2",
+      "Ariete"
+     ],
+     "reponse": "Leopard 2",
+     "info": "Indices visuels : Chenilles, 7 galets, tourelle anguleuse, canon de 120 mm. Le Leopard 2 est fabriqué par KNDS Deutschland (ex-Krauss-Maffei Wegmann)."
+    },
+    {
+     "vehicule": "M1 Abrams",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "M1 Abrams",
+      "M60 Patton",
+      "Leopard 2",
+      "T-80"
+     ],
+     "reponse": "M1 Abrams",
+     "info": "Indices visuels : Tourelle très large et plate, 7 galets, arrière massif. La turbine AGT1500 de l'Abrams développe 1 500 ch."
+    },
+    {
+     "vehicule": "Challenger 2",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Challenger 2",
+      "Leopard 2",
+      "M1 Abrams",
+      "Chieftain"
+     ],
+     "reponse": "Challenger 2",
+     "info": "Indices visuels : Tourelle très plate et anguleuse, 6 galets, jupes latérales. Le Challenger 2 est modernisé en Challenger 3, avec un canon lisse."
+    },
+    {
+     "vehicule": "Ariete",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Ariete",
+      "Centauro",
+      "Leopard 1",
+      "Dardo"
+     ],
+     "reponse": "Ariete",
+     "info": "Indices visuels : Chenilles, tourelle anguleuse proche de celle du Leopard 2. L'Ariete est produit par le consortium Iveco-Oto Melara."
+    },
+    {
+     "vehicule": "Leopard 1",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Leopard 1",
+      "M48 Patton",
+      "AMX-30",
+      "Leopard 2"
+     ],
+     "reponse": "Leopard 1",
+     "info": "Indices visuels : Chenilles, 7 galets, canon de 105 mm, silhouette plus légère que le Leopard 2. Le Leopard 1 a équipé de nombreuses armées de l'OTAN."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Leopard 1",
+     "q": "Ce véhicule est-il un Leopard 1 ?",
+     "reponse": "Oui",
+     "info": "C'est le Leopard 1. Indices visuels : Chenilles, 7 galets, canon de 105 mm, silhouette plus légère que le Leopard 2."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Ariete",
+     "q": "Ce véhicule est-il un Ariete ?",
+     "reponse": "Oui",
+     "info": "C'est le Ariete. Indices visuels : Chenilles, tourelle anguleuse proche de celle du Leopard 2."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Challenger 2",
+     "q": "Ce véhicule se déplace-t-il sur roues ?",
+     "reponse": "Non",
+     "info": "Challenger 2 : se déplace sur chenilles. Tourelle très plate et anguleuse, 6 galets, jupes latérales."
+    }
+   ]
+  },
+  {
+   "id": "art-otan-moyen",
+   "titre": "L'artillerie de l'OTAN",
+   "categorie": "artillerie",
+   "origine": "otan",
+   "niveau": "moyen",
+   "questions": [
+    {
+     "vehicule": "M142 HIMARS",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "M142 HIMARS",
+      "M270 MLRS",
+      "M109",
+      "Archer"
+     ],
+     "reponse": "M142 HIMARS",
+     "info": "Indices visuels : Camion 6x6 avec un seul caisson de roquettes à l'arrière. HIMARS : High Mobility Artillery Rocket System."
+    },
+    {
+     "vehicule": "M270 MLRS",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "M270 MLRS",
+      "M142 HIMARS",
+      "PzH 2000",
+      "M109"
+     ],
+     "reponse": "M270 MLRS",
+     "info": "Indices visuels : Chenilles, caisson double de roquettes à l'arrière. Le LRU français est une version du M270."
+    },
+    {
+     "vehicule": "PzH 2000",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "PzH 2000",
+      "M109",
+      "AS-90",
+      "CAESAR"
+     ],
+     "reponse": "PzH 2000",
+     "info": "Indices visuels : Chenilles, tourelle très volumineuse, canon très long. Le PzH 2000 peut tirer plusieurs obus qui arrivent en même temps sur la cible."
+    },
+    {
+     "vehicule": "M109",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "M109",
+      "PzH 2000",
+      "M270 MLRS",
+      "AS-90"
+     ],
+     "reponse": "M109",
+     "info": "Indices visuels : Chenilles, tourelle large, canon plus court avec frein de bouche. Le M109 est en service depuis les années 1960 et a été modernisé plusieurs fois (version Paladin)."
+    },
+    {
+     "vehicule": "Archer",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Archer",
+      "CAESAR",
+      "Zuzana",
+      "Dana"
+     ],
+     "reponse": "Archer",
+     "info": "Indices visuels : Camion articulé 6x6, canon replié sur la cabine en transport. Le système Archer est entièrement automatisé : l'équipage ne sort pas de la cabine."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "M109",
+     "q": "Ce véhicule est-il un M109 ?",
+     "reponse": "Oui",
+     "info": "C'est le M109. Indices visuels : Chenilles, tourelle large, canon plus court avec frein de bouche."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "PzH 2000",
+     "q": "Ce véhicule est-il un PzH 2000 ?",
+     "reponse": "Oui",
+     "info": "C'est le PzH 2000. Indices visuels : Chenilles, tourelle très volumineuse, canon très long."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "M142 HIMARS",
+     "q": "Ce véhicule se déplace-t-il sur roues ?",
+     "reponse": "Oui",
+     "info": "M142 HIMARS : se déplace sur roues. Camion 6x6 avec un seul caisson de roquettes à l'arrière."
+    }
+   ]
+  },
+  {
+   "id": "dro-otan-facile",
+   "titre": "Les drones de l'OTAN",
+   "categorie": "drone",
+   "origine": "otan",
+   "niveau": "facile",
+   "questions": [
+    {
+     "vehicule": "Bayraktar TB2",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Bayraktar TB2",
+      "MQ-9 Reaper",
+      "Heron",
+      "Wing Loong"
+     ],
+     "reponse": "Bayraktar TB2",
+     "info": "Indices visuels : Drone fin, empennage en V inversé, hélice à l'arrière. Le TB2 est fabriqué par l'entreprise turque Baykar."
+    },
+    {
+     "vehicule": "RQ-4 Global Hawk",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "RQ-4 Global Hawk",
+      "RQ-11 Raven",
+      "ScanEagle",
+      "Switchblade"
+     ],
+     "reponse": "RQ-4 Global Hawk",
+     "info": "Indices visuels : Très grand drone, réacteur sur le dos, nez bombé. Le Global Hawk vole vers 18 000 m d'altitude."
+    },
+    {
+     "vehicule": "Switchblade",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Switchblade",
+      "Lancet",
+      "RQ-11 Raven",
+      "Black Hornet"
+     ],
+     "reponse": "Switchblade",
+     "info": "Indices visuels : Petite munition tubulaire dont les ailes se déplient. Ses ailes se déplient à la sortie du tube."
+    },
+    {
+     "vehicule": "ScanEagle",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "ScanEagle",
+      "Global Hawk",
+      "Reaper",
+      "Bayraktar TB2"
+     ],
+     "reponse": "ScanEagle",
+     "info": "Indices visuels : Petit drone sans queue, ailes en flèche avec bouts relevés. Le ScanEagle est récupéré par le système Skyhook."
+    },
+    {
+     "vehicule": "RQ-11 Raven",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "RQ-11 Raven",
+      "MQ-9 Reaper",
+      "RQ-4 Global Hawk",
+      "ScanEagle"
+     ],
+     "reponse": "RQ-11 Raven",
+     "info": "Indices visuels : Petit drone à aile haute droite, lancé à la main. Le Raven pèse environ 2 kg."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Switchblade",
+     "q": "Ce véhicule est-il un RQ-11 Raven ?",
+     "reponse": "Non",
+     "info": "C'est le Switchblade. Indices visuels : Petite munition tubulaire dont les ailes se déplient."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "RQ-4 Global Hawk",
+     "q": "Ce véhicule est-il un RQ-4 Global Hawk ?",
+     "reponse": "Oui",
+     "info": "C'est le RQ-4 Global Hawk. Indices visuels : Très grand drone, réacteur sur le dos, nez bombé."
+    }
+   ]
+  },
+  {
+   "id": "log-otan-difficile",
+   "categorie": "logistique",
+   "origine": "otan",
+   "niveau": "difficile",
+   "titre": "Logistique OTAN : capacités",
+   "questions": [
+    {
+     "vehicule": "JLTV",
+     "q": "Quelle est la capacité principale de ce véhicule ?",
+     "choix": [
+      "Véhicule léger blindé transportant 4 soldats",
+      "Véhicule 4x4 polyvalent, non blindé à l'origine",
+      "Camion 8x8 d'environ 10 t de charge utile",
+      "Transporter un char de combat sur semi-remorque"
+     ],
+     "reponse": "Véhicule léger blindé transportant 4 soldats",
+     "info": "C'est le JLTV."
+    },
+    {
+     "vehicule": "HEMTT",
+     "q": "Quelle est la capacité principale de ce véhicule ?",
+     "choix": [
+      "Camion 8x8 d'environ 10 t de charge utile",
+      "Véhicule 4x4 polyvalent, non blindé à l'origine",
+      "Franchir les rivières en pont flottant",
+      "Porteur tout-terrain à très fort franchissement"
+     ],
+     "reponse": "Camion 8x8 d'environ 10 t de charge utile",
+     "info": "C'est le HEMTT."
+    },
+    {
+     "vehicule": "M1070 HET",
+     "q": "Quelle est la capacité principale de ce véhicule ?",
+     "choix": [
+      "Transporter un char de combat sur semi-remorque",
+      "Camion 8x8 d'environ 10 t de charge utile",
+      "Véhicule 4x4 polyvalent, non blindé à l'origine",
+      "Porteur tout-terrain à très fort franchissement"
+     ],
+     "reponse": "Transporter un char de combat sur semi-remorque",
+     "info": "C'est le M1070 HET."
+    },
+    {
+     "vehicule": "Unimog",
+     "q": "Quelle est la capacité principale de ce véhicule ?",
+     "choix": [
+      "Porteur tout-terrain à très fort franchissement",
+      "Franchir les rivières en pont flottant",
+      "Véhicule 4x4 polyvalent, non blindé à l'origine",
+      "Transporter un char de combat sur semi-remorque"
+     ],
+     "reponse": "Porteur tout-terrain à très fort franchissement",
+     "info": "C'est le Unimog."
+    },
+    {
+     "vehicule": "HMMWV",
+     "q": "Quelle est la capacité principale de ce véhicule ?",
+     "choix": [
+      "Véhicule 4x4 polyvalent, non blindé à l'origine",
+      "Franchir les rivières en pont flottant",
+      "Porteur tout-terrain à très fort franchissement",
+      "Camion 8x8 d'environ 10 t de charge utile"
+     ],
+     "reponse": "Véhicule 4x4 polyvalent, non blindé à l'origine",
+     "info": "C'est le HMMWV."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "HMMWV",
+     "q": "Ce véhicule était-il blindé dans sa version d'origine ?",
+     "reponse": "Non",
+     "info": "Le Humvee n'était pas conçu comme un véhicule blindé ; des kits ont été ajoutés en Irak."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "M1070 HET",
+     "q": "Cet ensemble peut-il transporter un char M1 Abrams ?",
+     "reponse": "Oui",
+     "info": "Le M1070 et sa remorque M1000 sont conçus pour transporter l'Abrams."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "JLTV",
+     "q": "Ce véhicule est-il conçu pour résister aux mines et aux engins explosifs ?",
+     "reponse": "Oui",
+     "info": "Le JLTV offre une protection proche de celle d'un MRAP."
+    }
+   ]
+  },
+  {
+   "id": "cav-cn-difficile",
+   "categorie": "cavalerie",
+   "origine": "chine",
+   "niveau": "difficile",
+   "titre": "Blindés chinois : armement",
+   "questions": [
+    {
+     "vehicule": "ZTQ-15",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 105 mm sur char léger chenillé",
+      "Canon de 125 mm capable de tirer des missiles antichars",
+      "Canon de 105 mm sur châssis 8x8",
+      "Canon de 120 mm à chargement manuel"
+     ],
+     "reponse": "Canon de 105 mm sur char léger chenillé",
+     "info": "C'est le ZTQ-15."
+    },
+    {
+     "vehicule": "ZTL-11",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 105 mm sur châssis 8x8",
+      "Canon de 125 mm capable de tirer des missiles antichars",
+      "Canon de 90 mm",
+      "Canon de 30 mm"
+     ],
+     "reponse": "Canon de 105 mm sur châssis 8x8",
+     "info": "C'est le ZTL-11."
+    },
+    {
+     "vehicule": "VT-4",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 125 mm capable de tirer des missiles antichars",
+      "Canon de 105 mm sur châssis 8x8",
+      "Canon de 105 mm sur char léger chenillé",
+      "Canon de 90 mm"
+     ],
+     "reponse": "Canon de 125 mm capable de tirer des missiles antichars",
+     "info": "C'est le VT-4."
+    },
+    {
+     "vehicule": "ZBL-08",
+     "q": "Quel est l'armement principal de ce véhicule ?",
+     "choix": [
+      "Canon de 30 mm",
+      "Canon de 90 mm",
+      "Canon de 105 mm sur châssis 8x8",
+      "Canon de 120 mm à chargement manuel"
+     ],
+     "reponse": "Canon de 30 mm",
+     "info": "C'est le ZBL-08."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "ZTZ-99",
+     "q": "Ce char est-il équipé d'un chargeur automatique ?",
+     "reponse": "Oui",
+     "info": "Comme les chars russes, le ZTZ-99 a un chargeur automatique et 3 membres d'équipage."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "ZTZ-96",
+     "q": "Ce char est-il armé d'un canon de 125 mm ?",
+     "reponse": "Oui",
+     "info": "Le ZTZ-96 porte un canon de 125 mm à âme lisse."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "ZTQ-15",
+     "q": "Ce char pèse-t-il plus de 50 tonnes ?",
+     "reponse": "Non",
+     "info": "Le ZTQ-15 est un char léger d'environ 33 à 36 t, conçu pour la montagne."
+    }
+   ]
+  },
+  {
+   "id": "inf-cn-moyen",
+   "titre": "L'infanterie chinoise",
+   "categorie": "infanterie",
+   "origine": "chine",
+   "niveau": "moyen",
+   "questions": [
+    {
+     "vehicule": "ZBD-04",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "ZBD-04",
+      "ZBL-08",
+      "ZBD-05",
+      "BMP-3"
+     ],
+     "reponse": "ZBD-04",
+     "info": "Indices visuels : Chenilles, tourelle de type BMP-3 (canons de 100 et 30 mm). Le ZBD-04 s'inspire de la tourelle du BMP-3 russe."
+    },
+    {
+     "vehicule": "ZBL-08",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "ZBL-08",
+      "ZBD-04",
+      "ZTL-11",
+      "BTR-82A"
+     ],
+     "reponse": "ZBL-08",
+     "info": "Indices visuels : 8 roues, coque anguleuse, tourelle avec canon de 30 mm. Le ZBL-08 (Type 08) équipe les brigades mécanisées sur roues."
+    },
+    {
+     "vehicule": "ZBD-05",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "ZBD-05",
+      "ZBD-04",
+      "ZBD-03",
+      "ZBL-08"
+     ],
+     "reponse": "ZBD-05",
+     "info": "Indices visuels : Engin amphibie à chenilles, avant plat et allongé. Le ZBD-05 se soulève sur l'eau comme un hors-bord."
+    },
+    {
+     "vehicule": "Dongfeng Mengshi",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Dongfeng Mengshi",
+      "Tigr",
+      "HMMWV",
+      "ZBL-08"
+     ],
+     "reponse": "Dongfeng Mengshi",
+     "info": "Indices visuels : 4x4 large et bas, proche du Humvee. Mengshi signifie « guerrier féroce »."
+    },
+    {
+     "vehicule": "ZBD-03",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "ZBD-03",
+      "ZBD-05",
+      "BMD-4M",
+      "ZBD-04"
+     ],
+     "reponse": "ZBD-03",
+     "info": "Indices visuels : Petit véhicule chenillé bas, conçu pour être parachuté. Le ZBD-03 peut être largué par parachute."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "ZBD-05",
+     "q": "Ce véhicule est-il un ZBD-05 ?",
+     "reponse": "Oui",
+     "info": "C'est le ZBD-05. Indices visuels : Engin amphibie à chenilles, avant plat et allongé."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "ZBD-04",
+     "q": "Ce véhicule est-il un BMP-3 ?",
+     "reponse": "Non",
+     "info": "C'est le ZBD-04. Indices visuels : Chenilles, tourelle de type BMP-3 (canons de 100 et 30 mm)."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "ZBD-03",
+     "q": "Ce véhicule se déplace-t-il sur chenilles ?",
+     "reponse": "Oui",
+     "info": "ZBD-03 : se déplace sur chenilles. Petit véhicule chenillé bas, conçu pour être parachuté."
+    }
+   ]
+  },
+  {
+   "id": "aer-cn-facile",
+   "titre": "Les aéronefs chinois",
+   "categorie": "aeronef",
+   "origine": "chine",
+   "niveau": "facile",
+   "questions": [
+    {
+     "vehicule": "J-20",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "J-20",
+      "J-10",
+      "Su-57",
+      "F-35"
+     ],
+     "reponse": "J-20",
+     "info": "Indices visuels : Grand chasseur furtif, plans canards, double dérive. Le J-20 est surnommé « Weilong »."
+    },
+    {
+     "vehicule": "Z-10",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Z-10",
+      "Z-20",
+      "Mi-24",
+      "Ka-52"
+     ],
+     "reponse": "Z-10",
+     "info": "Indices visuels : Hélicoptère fin, deux places en tandem, ailettes porte-armes. Le Z-10 est produit par Changhe."
+    },
+    {
+     "vehicule": "Y-20",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Y-20",
+      "A400M Atlas",
+      "Il-76",
+      "C-17"
+     ],
+     "reponse": "Y-20",
+     "info": "Indices visuels : Quadriréacteur à aile haute, empennage en T. Le Y-20 est surnommé « Kunpeng »."
+    },
+    {
+     "vehicule": "J-10",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "J-10",
+      "J-20",
+      "Rafale",
+      "JF-17"
+     ],
+     "reponse": "J-10",
+     "info": "Indices visuels : Monoréacteur, aile delta et plans canards, entrée d'air sous le fuselage. Le J-10 est entré en service au milieu des années 2000."
+    },
+    {
+     "vehicule": "Z-20",
+     "q": "Quel est ce véhicule ?",
+     "choix": [
+      "Z-20",
+      "Z-10",
+      "Mi-8",
+      "Z-8"
+     ],
+     "reponse": "Z-20",
+     "info": "Indices visuels : Hélicoptère de transport à la silhouette proche du Black Hawk. Le Z-20 existe aussi en version navale."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Z-10",
+     "q": "Ce véhicule est-il un Z-10 ?",
+     "reponse": "Oui",
+     "info": "C'est le Z-10. Indices visuels : Hélicoptère fin, deux places en tandem, ailettes porte-armes."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "J-20",
+     "q": "Ce véhicule est-il un F-35 ?",
+     "reponse": "Non",
+     "info": "C'est le J-20. Indices visuels : Grand chasseur furtif, plans canards, double dérive."
+    },
+    {
+     "type": "ouinon",
+     "vehicule": "Z-20",
+     "q": "Cet appareil est-il un hélicoptère ?",
+     "reponse": "Oui",
+     "info": "C'est le Z-20. Hélicoptère de transport à la silhouette proche du Black Hawk."
+    }
+   ]
+  }
+ ]
 }

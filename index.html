@@ -51,6 +51,8 @@ button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
 .ch.yn button{background:var(--card2);border-color:var(--yn);color:var(--yn);text-align:center;font-size:20px;min-height:64px}
 .ch button.good{border-color:var(--vert);background:#0f3a1e;color:#fff}
 .ch button.bad{border-color:var(--cerise);background:#3a0712;color:#fff}
+figure{margin:0 0 14px}figure .pic{margin-bottom:4px}figcaption{font-size:13px;color:var(--mute)}figcaption a,.info a{color:var(--yel)}
+.info a{display:inline-block;margin-top:8px;font-weight:600}
 .info{margin-top:14px;padding:12px 14px;border-left:4px solid var(--yel);background:var(--card);border-radius:0 10px 10px 0}
 .main{display:block;width:100%;margin-top:16px;background:var(--yel);color:#000;border:0;border-radius:10px;padding:14px;font-weight:700;font-size:17px;min-height:52px}
 .sec{background:var(--navy);color:var(--yel)}
@@ -73,7 +75,9 @@ const typ=qs=>{const y=qs.filter(isYN).length;return y===0?'<span class="typ t-q
 const lab=(arr,k)=>(arr.find(a=>a[0]===k)||[k,k])[1];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const app=document.getElementById("app");
-let DATA=[],st={v:"cats"};
+let DATA=[],VEH={},st={v:"cats"};
+const veh=q=>VEH[q.vehicule]||{};
+const imgSrc=f=>/^https?:/.test(f)?f:"images/"+f;
 const best=id=>{try{return JSON.parse(localStorage.getItem("best-"+id))}catch(e){return null}};
 const saveBest=(id,s,n)=>{try{const b=best(id);if(!b||s>b.s)localStorage.setItem("best-"+id,JSON.stringify({s,n}))}catch(e){}};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -98,10 +102,10 @@ function render(){
     const z=st.quiz,i=st.i,q=st.qs[i],n=st.qs.length;
     app.innerHTML=crumb()+`<h2>${esc(z.titre)} <span class="lvl ${esc(z.niveau)}">${esc(lab(LVL,z.niveau))}</span></h2>
     <div class="crumb">Question ${i+1} sur ${n} · Score ${st.score}</div><div class="bar"><i style="width:${i/n*100}%"></i></div>
-    ${q.image?`<img class="pic" src="images/${esc(q.image)}" alt="Véhicule à identifier">`:""}
+    ${(q.image||veh(q).image)?`<figure><img class="pic" src="${esc(imgSrc(q.image||veh(q).image))}" alt="Véhicule à identifier">${veh(q).credit&&!q.image?`<figcaption>Photo : ${esc(veh(q).credit)}${veh(q).source?` · <a href="${esc(veh(q).source)}" target="_blank" rel="noopener">source</a>`:""}</figcaption>`:""}</figure>`:""}
     ${isYN(q)?'<span class="typ t-yn">Oui / Non</span>':'<span class="typ t-qcm">QCM</span>'}<p class="q">${esc(q.q)}</p>
     <div class="ch${q.type==="ouinon"?" yn":""}">${q.ord.map((c,j)=>{let cl="";if(st.ans!=null){if(c===q.reponse)cl="good";else if(j===st.ans)cl="bad"}return `<button class="${cl}" data-ans="${j}" ${st.ans!=null?"disabled":""}>${esc(c)}</button>`}).join("")}</div>
-    ${st.ans!=null?`<div class="info"><b>${q.ord[st.ans]===q.reponse?"Bonne réponse !":"Raté : c'est "+esc(q.reponse)+"."}</b>${q.info?"<br>"+esc(q.info):""}</div><button class="main" data-next>${i+1<n?"Question suivante":"Voir mon score"}</button>`:""}`;
+    ${st.ans!=null?`<div class="info"><b>${q.ord[st.ans]===q.reponse?"Bonne réponse !":"Raté : c'est "+esc(q.reponse)+"."}</b>${q.info?"<br>"+esc(q.info):""}${veh(q).wiki?`<br><a href="${esc(veh(q).wiki)}" target="_blank" rel="noopener">Page Wikipédia : ${esc(veh(q).nom||q.vehicule)}</a>`:""}</div><button class="main" data-next>${i+1<n?"Question suivante":"Voir mon score"}</button>`:""}`;
   }else if(v==="end"){
     const z=st.quiz,n=st.qs.length,s=st.score,pct=s/n;
     app.innerHTML=crumb()+`<h2>${esc(z.titre)}</h2><div class="score">${s}/${n}</div>
@@ -123,7 +127,7 @@ app.addEventListener("click",e=>{
   else if("next" in d){if(st.i+1<st.qs.length){st.i++;st.ans=null;go(st)}else{saveBest(st.quiz.id,st.score,st.qs.length);go({...st,v:"end"})}}
 });
 fetch("quizzes.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
-  DATA=(j.quiz||[]).filter(q=>q&&q.id&&Array.isArray(q.questions)&&q.questions.length);
+  VEH=j.vehicules||{};DATA=(j.quiz||[]).filter(q=>q&&q.id&&Array.isArray(q.questions)&&q.questions.length);
   document.getElementById("foot").textContent=`Version des quiz ${j.version||"?"} · mise à jour le ${j.miseAJour||"?"} · ${DATA.length} quiz`;
   render();
 }).catch(()=>{app.innerHTML=`<p>Impossible de charger les quiz. Vérifie ta connexion puis recharge la page.</p>`});

@@ -31,6 +31,16 @@ Chaque quiz dans `quizzes.json` ressemble à ceci :
 }
 ```
 
+### Question oui/non
+
+Ajoutez `"type": "ouinon"` ; les boutons Oui et Non s'affichent automatiquement, pas besoin de `choix` :
+
+```json
+{"type": "ouinon", "q": "Le VBCI est-il un véhicule à chenilles ?", "image": "", "reponse": "Non", "info": "Le VBCI est un 8x8 à roues."}
+```
+
+Un même quiz peut mélanger questions QCM et questions oui/non.
+
 Valeurs autorisées :
 
 - `categorie` : `infanterie`, `cavalerie`, `genie`, `artillerie`, `logistique`, `aeronef`, `drone`

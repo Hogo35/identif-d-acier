@@ -41,6 +41,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .q{font-size:19px;font-weight:600;line-height:1.35;margin:0 0 14px}
 .pic{width:100%;max-height:300px;object-fit:contain;background:#000;border-radius:10px;margin-bottom:14px}
 .ch{display:grid;gap:8px}
+.ch.yn{grid-template-columns:1fr 1fr}
 .ch button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:13px 14px;text-align:left;min-height:52px;font-weight:600}
 .ch button.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}
 .ch button.bad{border-color:var(--ko);background:color-mix(in srgb,var(--ko) 15%,var(--card))}
@@ -91,7 +92,7 @@ function render(){
     <div class="crumb">Question ${i+1} sur ${n} · Score ${st.score}</div><div class="bar"><i style="width:${i/n*100}%"></i></div>
     ${q.image?`<img class="pic" src="images/${esc(q.image)}" alt="Véhicule à identifier">`:""}
     <p class="q">${esc(q.q)}</p>
-    <div class="ch">${q.ord.map((c,j)=>{let cl="";if(st.ans!=null){if(c===q.reponse)cl="good";else if(j===st.ans)cl="bad"}return `<button class="${cl}" data-ans="${j}" ${st.ans!=null?"disabled":""}>${esc(c)}</button>`}).join("")}</div>
+    <div class="ch${q.type==="ouinon"?" yn":""}">${q.ord.map((c,j)=>{let cl="";if(st.ans!=null){if(c===q.reponse)cl="good";else if(j===st.ans)cl="bad"}return `<button class="${cl}" data-ans="${j}" ${st.ans!=null?"disabled":""}>${esc(c)}</button>`}).join("")}</div>
     ${st.ans!=null?`<div class="info"><b>${q.ord[st.ans]===q.reponse?"Bonne réponse !":"Raté : c'est "+esc(q.reponse)+"."}</b>${q.info?"<br>"+esc(q.info):""}</div><button class="main" data-next>${i+1<n?"Question suivante":"Voir mon score"}</button>`:""}`;
   }else if(v==="end"){
     const z=st.quiz,n=st.qs.length,s=st.score,pct=s/n;
@@ -102,7 +103,7 @@ function render(){
 }
 function start(id){
   const z=DATA.find(q=>q.id===id);if(!z)return;
-  go({v:"play",cat:z.categorie,orig:z.origine,quiz:z,qs:shuffle(z.questions).map(q=>({...q,ord:shuffle(q.choix)})),i:0,score:0,ans:null});
+  go({v:"play",cat:z.categorie,orig:z.origine,quiz:z,qs:shuffle(z.questions).map(q=>({...q,ord:q.type==="ouinon"?["Oui","Non"]:shuffle(q.choix||[])})),i:0,score:0,ans:null});
 }
 app.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b||b.disabled)return;const d=b.dataset;
